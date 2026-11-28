@@ -619,18 +619,31 @@ pre {
 }
 
 @media screen and (min-width: 961px) {
+  #header {
+    box-sizing: border-box;
+    width: clamp(200px, 16%, 300px);
+  }
+
   #content, #comments {
     float: none;
     width: auto;
     max-width: none;
-    margin-left: 20%;
+    margin-left: clamp(200px, 16%, 300px);
     padding: 0 32px !important;
   }
 
   #main_content, #disqus_container {
     float: none;
     width: 100%;
-    max-width: 900px;
+    max-width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (min-width: 1500px) {
+  #content, #comments {
+    margin-right: clamp(200px, 16%, 300px);
   }
 }
 
