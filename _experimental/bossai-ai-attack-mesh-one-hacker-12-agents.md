@@ -33,9 +33,19 @@ In short: BOSSAI is an AI attack mesh of 12 agents that Acronis's Threat Researc
 
 BOSSAI is the name Acronis TRU gave to a set of 12 AI agents, nine active and three configured but unused, all directed by one operator. Acronis found it through what first looked like a misconfigured development server. It turned out to hold more than 90,000 files, about 9 GB of logs, agent conversations, command histories, tools and victim data.
 
+<figure>
+  <img src="/assets/images/experimental/bossai-ai-attack-mesh-one-hacker-12-agents-by-the-numbers.svg" alt="Four headline figures: 12 agents, 11 countries, over 90,000 files and 12 days observed." width="1200" height="675" loading="lazy">
+  <figcaption>One operator ran 12 agents against organisations in 11 countries (Acronis TRU).</figcaption>
+</figure>
+
 The agents split into two jobs. Builder agents set up servers, DNS and tooling. Attacker agents scanned and exploited targets. Acronis names Hermes as the primary attack agent, alongside Cursor, Trae and a CyberStrike instance, while Grok was the main builder.
 
 One detail matters for how "autonomous" this really was: Acronis says no agent-to-agent communication was set up. The operator sat in the middle and copied output from one agent into the next.
+
+<figure>
+  <img src="/assets/images/experimental/bossai-ai-attack-mesh-one-hacker-12-agents-workflow.svg" alt="Four-step flow from builder agents through the human operator to attacker agents and victims." width="1200" height="675" loading="lazy">
+  <figcaption>No agent-to-agent communication existed: the human operator carried work between the agents (Acronis TRU).</figcaption>
+</figure>
 
 ## What did the BOSSAI mesh actually hit?
 

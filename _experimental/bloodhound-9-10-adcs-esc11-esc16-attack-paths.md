@@ -42,6 +42,11 @@ BloodHound 9.10 is a feature release of SpecterOps' open-source attack path tool
 
 SharpHound v2.18.0 was tagged on GitHub on 12 November and listed in the 16 November release notes. AzureHound had no release.
 
+<figure>
+  <img src="/assets/images/experimental/bloodhound-9-10-adcs-esc11-esc16-attack-paths-release-timeline.svg" alt="Timeline of BloodHound 9.10 releases from the release candidate on 9 November to v9.10.1." width="1200" height="675" loading="lazy">
+  <figcaption>The collector shipped four days before the 9.10.0 feature release, and the fix release followed three days later.</figcaption>
+</figure>
+
 According to the official release notes, the main changes are:
 
 - **ADCS ESC11 support:** BloodHound ingests the CA's RPCEncryptionEnforced property and builds a new CoerceAndRelayNTLMToADCSRPC edge, with an Enterprise finding for Tier Zero accounts.
@@ -59,6 +64,11 @@ ESC11 is NTLM relay to a certificate authority's RPC interface. Compass Security
 The weakness is a CA that accepts certificate requests over the ICPR RPC interface without packet privacy. That happens when the IF_ENFORCEENCRYPTICERTREQUEST flag is missing from the CA's InterfaceFlags. Compass says the flag is on by default from Windows Server 2012, but some organisations removed it to keep old clients working.
 
 The result, per Compass and the Certipy wiki, is that an attacker who coerces and relays NTLM authentication from a privileged machine or user can obtain a certificate as that identity. ESC8 does the same against the web enrolment endpoint; ESC11 reaches the CA over RPC.
+
+<figure>
+  <img src="/assets/images/experimental/bloodhound-9-10-adcs-esc11-esc16-attack-paths-esc11-attack-chain.svg" alt="Four-stage flow showing how ESC11 turns a relayed NTLM login into a certificate." width="1200" height="675" loading="lazy">
+  <figcaption>ESC11 needs only a CA without the encryption flag and a relayed privileged login to yield a certificate.</figcaption>
+</figure>
 
 ## What is ADCS ESC16?
 

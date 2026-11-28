@@ -48,6 +48,11 @@ According to the talk materials, there are two routes off a compromised host:
 
 The abstract lists the primitives involved: exporting or reissuing certificates, replaying sessions, abusing enrollment flows and rebuilding posture state. The repository's mapping document describes the talk as five steps: discover, map trust, choose a route, rebuild, validate.
 
+<figure>
+  <img src="/assets/images/experimental/pass-the-device-sase-vpn-trust-code-blue-2026-five-steps.svg" alt="Five-step flow of the Pass-the-Device methodology from discovery to validation." width="1200" height="675" loading="lazy">
+  <figcaption>The mapping document describes the talk as five steps, with a copy or enroll choice in the middle.</figcaption>
+</figure>
+
 The vendors named in the abstract are Palo Alto, Cisco, Netskope and Zscaler. The talk classifies which primitives recur across them and when each one succeeds or fails. No product versions are given in the public abstract, and no CVE is attached.
 
 ## What tools were released?
@@ -63,6 +68,11 @@ It holds slides in English and Japanese (50 talk slides plus a 24-page appendix)
 | Cisco Profile Lens | Parses the pre-auth HostScan posture profile |
 | GlobalProtect Recon | Reports a portal's sign-in requirements, gateways and HIP requirements |
 | SAML Bridge | Lab-only TLS-intercepting proxy for IdP sign-in |
+
+<figure>
+  <img src="/assets/images/experimental/pass-the-device-sase-vpn-trust-code-blue-2026-by-the-numbers.svg" alt="Three headline numbers: five tools, 50 talk slides and a 24-page appendix." width="1200" height="675" loading="lazy">
+  <figcaption>The release is mostly slides and reconnaissance tools, with no tool that opens a tunnel.</figcaption>
+</figure>
 
 The README stresses that none of the tools establishes a tunnel, requests an enrollment certificate or generates posture data on its own. It credits earlier work, including rotarydrone's GlobalUnProtect and AmberWolf's NachoVPN research. If you track red team tooling, this sits alongside identity attack-path work such as [BloodHound's new ADCS edges](/experimental/bloodhound-9-10-adcs-esc11-esc16-attack-paths/) and the [ARES red team platform](/experimental/ares-red-team-platform-active-directory-cloud/).
 

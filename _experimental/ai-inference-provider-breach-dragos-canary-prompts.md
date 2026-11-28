@@ -53,11 +53,21 @@ When a key was used or a URL was fetched, Dragos could map it back to one reques
 | Fastest key testing | Within a few hours |
 | Earliest observed incident | Mid-July 2026 |
 
+<figure>
+  <img src="/assets/images/experimental/ai-inference-provider-breach-dragos-canary-prompts-by-the-numbers.svg" alt="Three headline figures: about two million canary prompts, at least three providers exposed, 125 endpoints removed." width="1200" height="675" loading="lazy">
+  <figcaption>Dragos sent about two million canary prompts and found at least three exposed providers; OpenRouter pulled 125 endpoints from ZDR eligibility.</figcaption>
+</figure>
+
 Secondary coverage rounds these differently. SecurityWeek says roughly 200 keys, Dataconomy says several hundred. The Dragos post itself says a couple hundred.
 
 ## What did the attackers do with stolen prompts?
 
 They went straight for the cloud. According to Dragos, attackers tested each AWS key, listed S3 buckets, and searched Secrets Manager and Parameter Store. They then tried to enable Bedrock models, create Bedrock API keys and add IAM users, which is classic persistence and resource abuse.
+
+<figure>
+  <img src="/assets/images/experimental/ai-inference-provider-breach-dragos-canary-prompts-attacker-steps.svg" alt="Four-step flow of attacker actions with stolen AWS keys, from key testing to Bedrock and IAM abuse." width="1200" height="675" loading="lazy">
+  <figcaption>Attackers moved from testing keys to listing buckets, searching secrets and trying to create access. Data: Dragos.</figcaption>
+</figure>
 
 In the largest breach, attackers were copying requests at the provider's front door, before a model ever ran. Some of the stolen requests had been rejected by the provider and never processed. In another case, one adversary hit two providers at once from a single rented server.
 

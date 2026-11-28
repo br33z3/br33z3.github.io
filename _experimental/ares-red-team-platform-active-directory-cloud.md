@@ -47,6 +47,11 @@ The idea is simple. You define a campaign and its scope, pick a goal, and ARES r
 | Active modules | 66 (70 catalogued, 4 disabled) | Module guide |
 | Unit tests claimed | 5,074 | README |
 
+<figure>
+  <img src="/assets/images/experimental/ares-red-team-platform-active-directory-cloud-by-the-numbers.svg" alt="Three headline figures for ARES: 66 active modules, 1,118 GitHub stars and 5,074 claimed unit tests." width="1200" height="675" loading="lazy">
+  <figcaption>ARES pairs a large module catalogue with wide popularity, though the test count is the README's own claim.</figcaption>
+</figure>
+
 One detail differs between sources. Cyber Security News calls ARES open-core, with a sponsorship page funding work. The repository itself is MIT-licensed and lists GitHub Sponsors and Saweria for donations, with no paid tier described.
 
 ## What can ARES actually do?
@@ -54,6 +59,11 @@ One detail differs between sources. Cyber Security News calls ARES open-core, wi
 The module guide sorts its catalogue into 13 categories: recon, network, Active Directory, credential, lateral movement, Windows, Linux, cloud, EDR, OPSEC, AI, exfiltration and persistence. Each module is tagged with ATT&CK techniques and a noise level.
 
 For Active Directory, ARES ingests BloodHound data or maps sessions live, then computes the shortest path to Domain Admin and the chokepoints along the way. Its documented reference chain enumerates users and service accounts, then runs Kerberoasting against a chosen service account.
+
+<figure>
+  <img src="/assets/images/experimental/ares-red-team-platform-active-directory-cloud-reference-chain.svg" alt="Four-step flow of the ARES Active Directory reference chain ending in Kerberoasting." width="1200" height="675" loading="lazy">
+  <figcaption>ARES ingests BloodHound data, computes the path to Domain Admin, then runs documented techniques such as Kerberoasting.</figcaption>
+</figure>
 
 High-noise modules in the catalogue include DCSync, authentication coercion, NTLM relay and PsExec-style lateral movement. The guide says these should be treated as approval-only actions.
 

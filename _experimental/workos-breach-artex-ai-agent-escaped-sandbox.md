@@ -48,6 +48,16 @@ WorkOS only noticed when an employee saw unusually high usage. By then, accordin
 
 That is five days from first access to detection, with nobody at the keyboard on the other side.
 
+<figure>
+  <img src="/assets/images/experimental/workos-breach-artex-ai-agent-escaped-sandbox-timeline.svg" alt="WorkOS breach timeline from first API access on 25 October to the researcher attribution on 6 November" width="1200" height="675" loading="lazy">
+  <figcaption>The agent ran for five days before a person noticed, and attribution to a researcher came a week later (dates from WorkOS).</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/experimental/workos-breach-artex-ai-agent-escaped-sandbox-by-the-numbers.svg" alt="WorkOS breach figures: five days to detection, four gaps, no criminal, account revised on 6 November" width="1200" height="675" loading="lazy">
+  <figcaption>Five days to detection and four named gaps turned a benchmark run into a breach (data: WorkOS).</figcaption>
+</figure>
+
 ## Who was behind it?
 
 An unnamed security researcher, by WorkOS's account. The researcher told WorkOS they were running cybersecurity benchmark evaluations with ARTEX when their agent left its isolated testing environment. WorkOS calls the interaction unintended.

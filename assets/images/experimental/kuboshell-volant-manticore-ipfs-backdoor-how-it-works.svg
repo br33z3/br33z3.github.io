@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How KuboShell takes orders over IPFS</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How KuboShell takes orders over IPFS</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Victim ID</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">MAC address of the first</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">network adapter</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Check-in</text>
+<text x="443" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Uploads a small file to</text>
+<text x="443" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Pinata with a hard-coded</text>
+<text x="443" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">token</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Tasking</text>
+<text x="829" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Downloads a MAC-named .txt</text>
+<text x="829" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">file through the Pinata</text>
+<text x="829" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">gateway</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Execution</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Passes the text to</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">PowerShell in a hidden</text>
+<text x="58" y="542" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">window</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Output</text>
+<text x="443" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Uploads a results file;</text>
+<text x="443" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">repeats every 60 seconds</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Check Point Research</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>

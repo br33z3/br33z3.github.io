@@ -51,6 +51,11 @@ Security Affairs, summarising Google's threat intelligence report of 16 November
 | 26 Nov 2026 | Open-source CyberStrikeAI discontinued and removed | ThreatBook |
 | 28 Nov 2026 | Original repo returns 'not found'; copies remain | GitHub API |
 
+<figure>
+  <img src="/assets/images/experimental/cyberstrikeai-shut-down-threatbook-forks-timeline.svg" alt="Timeline from ThreatBook acquisition on 30 September to the shutdown and surviving copies." width="1200" height="675" loading="lazy">
+  <figcaption>The official repository vanished within two months of the acquisition, but copies were still live two days later.</figcaption>
+</figure>
+
 ## Why was CyberStrikeAI shut down?
 
 ThreatBook's stated reason is abuse. Its announcement says attackers are increasingly using AI pentest tools, CyberStrikeAI included, to run malicious attacks, and that several well-known open-source frameworks have been exploited in one way or another.
@@ -70,6 +75,11 @@ Much smaller. The Shadowserver Foundation's 25 November report, as reported by I
 | Others | 7% | about 300 |
 
 The rough counts are our arithmetic from the published percentages. Shadowserver itself cautions that a server running one of these tools is not necessarily malicious, because authorised testers use them too.
+
+<figure>
+  <img src="/assets/images/experimental/cyberstrikeai-shut-down-threatbook-forks-server-share.svg" alt="Bar chart of ARTEX, other frameworks and CyberStrikeAI shares of agentic offensive framework servers." width="1200" height="675" loading="lazy">
+  <figcaption>CyberStrikeAI was a small slice of exposed servers compared with ARTEX (Shadowserver, 23 November).</figcaption>
+</figure>
 
 Google's view, as Security Affairs reports it, is that CyberStrikeAI and HexStrike AI were still being tested by threat actors, while Cairn and PentAGI had been seen in real attacks. For what an observed Cairn intrusion looks like, see [Cairn: the AI agents that found a zero-day](/experimental/cairn-ai-agents-found-a-zero-day/).
 

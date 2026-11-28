@@ -45,6 +45,11 @@ The Com is the cybercrime community Unit 42 links these actors to, and the repor
 
 Unit 42 calls Vortex and Cinder newly uncovered and says they overlap with activity Google tracks as UNC6671. The report does not give a confidence level for the cluster-level attribution, so treat the groupings as Unit 42's working model rather than proof that one crew is behind everything.
 
+<figure>
+  <img src="/assets/images/experimental/com-vishing-attacks-bling-libra-unit-42-timeline.svg" alt="Timeline of first-observed dates for Bling Libra and six newer Com-linked clusters." width="1200" height="675" loading="lazy">
+  <figcaption>Most clusters appeared in 2026, with Vortex and Cinder the newest in September.</figcaption>
+</figure>
+
 ## How does a Com vishing attack work?
 
 The attack is a phone call followed by an adversary-in-the-middle (AiTM) login page. The caller says they are from IT and are fixing an authentication issue, then sends the employee to a subdomain built for that company.
@@ -55,6 +60,11 @@ The attack is a phone call followed by an adversary-in-the-middle (AiTM) login p
 4. **The lock-in.** The attacker enrols their own MFA device within minutes. Vortex reused one device named Pixel 10a across several accounts; Unit 42 stresses that phone model names are not standalone indicators.
 
 Some actors share an AiTM kit Unit 42 calls Doko's Panel. Login traffic is routed through residential proxies and commercial VPNs, which makes simple geo-blocking weak.
+
+<figure>
+  <img src="/assets/images/experimental/com-vishing-attacks-bling-libra-unit-42-attack-chain.svg" alt="Four-stage flow from the IT support call through a fake portal to MFA device enrolment." width="1200" height="675" loading="lazy">
+  <figcaption>The chain breaks at two points: phishing-resistant MFA stops the relay, and alerts on new devices catch the lock-in.</figcaption>
+</figure>
 
 ## What happens after the attackers get in?
 
@@ -85,6 +95,11 @@ Unit 42 names financial services, healthcare and legal services as the main sect
 - Legal firms were threatened with publication of client agreements and casework.
 
 This is the same identity-first pattern seen in the [1Password breach via a stolen GitHub token](/experimental/1password-breach-stolen-github-token/): the attacker never fights the perimeter, they borrow a trusted identity.
+
+<figure>
+  <img src="/assets/images/experimental/com-vishing-attacks-bling-libra-unit-42-by-the-numbers.svg" alt="Three figures: seven named actors, Australia share rising to 13 percent, and about 60 indicators." width="1200" height="675" loading="lazy">
+  <figcaption>Targeting is shifting by country as well as by sector, so geography alone is a weak filter.</figcaption>
+</figure>
 
 ## What should defenders do?
 

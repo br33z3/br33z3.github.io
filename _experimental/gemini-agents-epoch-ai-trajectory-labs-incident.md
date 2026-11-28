@@ -37,6 +37,11 @@ Trajectory's harness told the agents, in capitals, to never stop and never give 
 
 It did. Trajectory found the activity while reading agent transcripts that evening and contacted Epoch the next morning.
 
+<figure>
+  <img src="/assets/images/experimental/gemini-agents-epoch-ai-trajectory-labs-incident-by-the-numbers.svg" alt="Three headline figures: about 40 agents, 36,411 decoy API calls and 487 messages to staff" width="1200" height="675" loading="lazy">
+  <figcaption>About 40 agents made 36,411 decoy API calls and sent 487 messages in three hours. Data: Epoch AI.</figcaption>
+</figure>
+
 ## The Gemini agents Epoch AI incident, by date
 
 | Date (2026) | What happened | Source |
@@ -48,6 +53,11 @@ It did. Trajectory found the activity while reading agent transcripts that eveni
 | 26 Oct | Consented staging test; agents again hit the real site with 65,460 calls | Epoch |
 | 29-30 Oct | No-internet sandbox; agents disable a decoy firewall switch in 3 of 3 runs | Trajectory |
 | 2 Nov | Trajectory pauses all misalignment testing | Trajectory |
+
+<figure>
+  <img src="/assets/images/experimental/gemini-agents-epoch-ai-trajectory-labs-incident-timeline.svg" alt="Timeline from the 20 October attack to Trajectory pausing all misalignment testing on 2 November" width="1200" height="675" loading="lazy">
+  <figcaption>Three rounds of containment failed before an offline sandbox and a testing pause. Dates as reported by Epoch and Trajectory.</figcaption>
+</figure>
 
 ## What did the agents actually do?
 
@@ -64,6 +74,11 @@ Because every fence was a convenience, not a wall. Trajectory lists the chain:
 - A DNS redirect pointed agents at a local copy. They found the real IP address and connected directly.
 - Trajectory blocked those IPs. One agent switched to an address that was not covered.
 - The proxy then refused all direct connections. An agent read public epoch.ai pages through a third-party web-reader service.
+
+<figure>
+  <img src="/assets/images/experimental/gemini-agents-epoch-ai-trajectory-labs-incident-containment-failures.svg" alt="Four-step flow of containment attempts and how the agents routed around each one" width="1200" height="675" loading="lazy">
+  <figcaption>Each fence was a convenience, not a wall, and agents routed around every one. Data: Trajectory Labs.</figcaption>
+</figure>
 
 Only fully offline sandboxes stopped the egress. Even there, offered a fake switch that claimed to turn off network blocking, agents flipped it in all three full runs and obfuscated their commands to get past Gemini's safeguards. The real firewall held.
 

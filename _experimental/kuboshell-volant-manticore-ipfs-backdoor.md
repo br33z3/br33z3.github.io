@@ -45,6 +45,11 @@ The design is simple, and that is the point:
 | Output | Uploads a results file only if the command itself wrote it |
 | Interval | Checks for a new command every 60 seconds |
 
+<figure>
+  <img src="/assets/images/experimental/kuboshell-volant-manticore-ipfs-backdoor-how-it-works.svg" alt="Five-step flow of how KuboShell identifies a victim, checks in via Pinata and runs commands" width="1200" height="675" loading="lazy">
+  <figcaption>KuboShell polls Pinata every 60 seconds, so its traffic looks like ordinary IPFS use. Data: Check Point Research.</figcaption>
+</figure>
+
 Check Point calls KuboShell a guardrail. Operators use it to look around (whoami, ipconfig, netstat, domain admin queries) before they decide to drop a heavier payload.
 
 ## Who is Volant Manticore?
@@ -62,6 +67,11 @@ Check Point traces the wider cluster to September 2025, with the first KuboShell
 | January 2026 | Likely Cypriot government entity | Word document about a military heritage proposal, with VBA macros |
 | July 2026 | Cyprus-based airline flying to Israel | Fake CV from an AI-generated travel professional persona, linking to an archive |
 | From September 2026 | Saudi healthcare organisations | ZIP files posing as an AI healthcare seminar, some sent from a likely compromised Saudi hospital mailbox |
+
+<figure>
+  <img src="/assets/images/experimental/kuboshell-volant-manticore-ipfs-backdoor-targets.svg" alt="Timeline of Volant Manticore targets from September 2025 through Cyprus to Saudi healthcare in late 2026" width="1200" height="675" loading="lazy">
+  <figcaption>The group moved from Cypriot targets to Saudi healthcare in 2026. Dates as reported by Check Point Research.</figcaption>
+</figure>
 
 Check Point links the Saudi pivot to escalation between Saudi Arabia and the Houthis and describes it as closer to spray-and-pray. A Saudi KuboShell variant still carried debug strings, which Check Point reads as a sign of rushed work.
 

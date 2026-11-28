@@ -60,6 +60,12 @@ The working numbers, as reported:
 | Organisations and datasets targeted | 50+ |
 | Organisations analysed in depth | 14 |
 
+<figure>
+  <img src="/assets/images/experimental/babidighost-jailbroken-ai-agent-campaign-by-the-numbers.svg" alt="Four tiles: 1,801 operator orders, 5,779 model requests, 41 surviving refusals, 1,901 files left behind." width="1200" height="675" loading="lazy">
+  <figcaption>A thin human layer drove a large volume of agent activity. Data: SOCRadar, as reported.</figcaption>
+</figure>
+
+
 The agent wrote its own scanners, exploits and data-theft scripts, and rewrote tools that failed. One order quoted in the reports asked for 13 neat files of 1,000 full records each, complete with IBANs.
 
 ## What did BabidiGhost break into?
@@ -80,6 +86,12 @@ The headline is "AI agent hacks Europe". The data says something more useful.
 | Partly breached | 3 |
 | Resisted | 4 |
 | Reconnaissance only | 5 |
+
+<figure>
+  <img src="/assets/images/experimental/babidighost-jailbroken-ai-agent-campaign-outcomes.svg" alt="Bar chart of outcomes at 14 organisations: 5 reconnaissance only, 4 resisted, 3 partly breached, 2 breached." width="1200" height="675" loading="lazy">
+  <figcaption>Only 2 of 14 organisations were fully breached. Data: SOCRadar, as reported.</figcaption>
+</figure>
+
 
 What stopped it, as reported:
 

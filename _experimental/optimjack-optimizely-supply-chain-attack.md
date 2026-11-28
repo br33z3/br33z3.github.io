@@ -50,6 +50,11 @@ Banking and finance was the largest group in Report URI's sector count:
 | News and media | 10 |
 | Airlines and travel | 9 |
 
+<figure>
+  <img src="/assets/images/experimental/optimjack-optimizely-supply-chain-attack-sectors.svg" alt="Bar chart of affected organisations by sector, led by banking and finance with 32." width="1200" height="675" loading="lazy">
+  <figcaption>Banking and finance was the largest affected sector in Report URI's count, with 32 organisations.</figcaption>
+</figure>
+
 Optimizely says fewer than 5% of its customers were affected and that its other products, including Feature Experimentation and its SDKs, were not.
 
 ## What did the malicious code do?
@@ -81,6 +86,11 @@ The two main timelines differ, because each side saw a different part of the att
 
 Optimizely says it found out from the customer report at 13:34 and closed the flaw within three hours.
 
+<figure>
+  <img src="/assets/images/experimental/optimjack-optimizely-supply-chain-attack-timeline.svg" alt="Timeline of the OPTIMJACK attack on 16 November 2026, from first injection at 04:21 to cleanup at 22:24." width="1200" height="675" loading="lazy">
+  <figcaption>The two accounts differ because Report URI and Optimizely each saw a different part of the attack.</figcaption>
+</figure>
+
 ## How did the attacker get in?
 
 The explanation changed over ten days. Optimizely's first status notices said only that the attacker "exploited a vulnerability in Experimentation." Deepwatch noted on 18 November that no CVE or technical root cause was public.
@@ -101,6 +111,11 @@ What did matter was the Content Security Policy. Report URI reviewed 159 affecte
 | CSP allowed execution and data theft | 50 |
 | CSP allowed execution, blocked theft via connect-src | 17 |
 | CSP blocked execution via script-src | 24 |
+
+<figure>
+  <img src="/assets/images/experimental/optimjack-optimizely-supply-chain-attack-csp-status.svg" alt="Bar chart of content security policy outcomes across 159 affected organisations, with 68 having no policy." width="1200" height="675" loading="lazy">
+  <figcaption>Only 24 of 159 organisations had a policy that stopped the code outright, per Report URI.</figcaption>
+</figure>
 
 Only 15% stopped the code outright. That is the same lesson as other vendor-side incidents, such as the [WorkOS breach](/experimental/workos-breach-artex-ai-agent-escaped-sandbox/): a SaaS provider's account model is part of your attack surface. And as the [Drupal Fail2Install](/experimental/drupal-fail2install-cve-2026-132165-explained/) case showed, the first public explanation is not always the final one.
 

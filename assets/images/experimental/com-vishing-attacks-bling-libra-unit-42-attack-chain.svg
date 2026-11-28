@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How a Com vishing attack unfolds</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How a Com vishing attack unfolds</text>
+<rect x="40" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">The call</text>
+<text x="58" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Attacker poses as</text>
+<text x="58" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">IT support fixing</text>
+<text x="58" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">an authentication</text>
+<text x="58" y="382" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">issue</text>
+<path d="M299 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="347" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Fake portal</text>
+<text x="347" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Short-lived company</text>
+<text x="347" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">subdomain on an</text>
+<text x="347" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">SSO-themed domain</text>
+<path d="M588 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="636" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Live relay</text>
+<text x="636" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Page proxies</text>
+<text x="636" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">password and MFA</text>
+<text x="636" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">approval to the</text>
+<text x="636" y="382" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">attacker</text>
+<path d="M877 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="925" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Lock-in</text>
+<text x="925" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Attacker enrols own</text>
+<text x="925" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">MFA device within</text>
+<text x="925" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">minutes</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Unit 42, Dialing for Data, 20 Nov 2026</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>

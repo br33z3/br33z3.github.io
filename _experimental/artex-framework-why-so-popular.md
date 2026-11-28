@@ -42,6 +42,11 @@ ARTEX is an open-source framework that lets large language model (LLM) agents ru
 
 That loop is the whole trick. No single step is new. What is new is that nobody has to sit at the keyboard between steps.
 
+<figure>
+  <img src="/assets/images/experimental/artex-framework-why-so-popular-agent-loop.svg" alt="Four-step diagram of the ARTEX loop: planner, intents, worker agents and results returning to the graph." width="1200" height="675" loading="lazy">
+  <figcaption>The loop repeats with no human between steps, which is the new part. Source: Microsoft's write-up.</figcaption>
+</figure>
+
 ## A short timeline
 
 | When | What happened |
@@ -51,6 +56,11 @@ That loop is the whole trick. No single step is new. What is new is that nobody 
 | 5 November | Microsoft documents an agentic framework going from a leaked GitHub secret to Azure Key Vault exfiltration in five minutes |
 | 12 November | Arctic Wolf reports AntiFox, an ARTEX fork, used against AWS environments |
 | 25 November | Microsoft says six threat groups have adopted ARTEX, including Chinese and North Korean state-linked actors |
+
+<figure>
+  <img src="/assets/images/experimental/artex-framework-why-so-popular-timeline.svg" alt="Timeline of ARTEX from its July 2026 publication to Microsoft's 25 November report." width="1200" height="675" loading="lazy">
+  <figcaption>ARTEX went from first publication to six tracked threat groups in about four months.</figcaption>
+</figure>
 
 ## Why did ARTEX get so popular?
 
@@ -75,6 +85,11 @@ When the original repository disappeared in October, the AGPL-3.0 licence meant 
 | AntiFox-AI/antifox | 928 | Chinese-language derivative seen in attacks |
 
 One repository became dozens, in five languages. Removing the upstream did not remove the tool. It removed the single place where anyone could have added guardrails.
+
+<figure>
+  <img src="/assets/images/experimental/artex-framework-why-so-popular-fork-stars.svg" alt="Bar chart of GitHub stars on five ARTEX forks, led by BaaRai/ARTEX with 23,864." width="1200" height="675" loading="lazy">
+  <figcaption>The largest fork holds 23,864 stars, far above the other forks. Data: GitHub API, 28 November 2026.</figcaption>
+</figure>
 
 ### 4. Speed that humans cannot match
 

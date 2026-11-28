@@ -37,6 +37,11 @@ The notice names that system as a pre-production environment of Maximo, the plat
 
 Most other coverage, including write-ups from RedEye Security, CyberBay and BreachHistory, builds on BleepingComputer's report and Bell's statement to it. We could not open Bell's own community forum notice, so the details below are as reported by BleepingComputer.
 
+<figure>
+  <img src="/assets/images/experimental/bell-canada-breach-agentic-hacker-maximo-timeline.svg" alt="Timeline from the Chainalysis notice on 30 October to the Cyber Centre update on 21 November." width="1200" height="675" loading="lazy">
+  <figcaption>Three weeks separate two large companies using the word agentic, with the intrusion itself on 17 November.</figcaption>
+</figure>
+
 ## What data did the attacker take?
 
 According to the notice, the data was business information, not consumer account data.
@@ -76,6 +81,11 @@ The pattern is the same in both: real, limited data exposure, a new label, and n
 ## Why would an AI agent hit a pre-production system?
 
 We do not know how the attacker got in, so this is context rather than a finding. Canada's Cyber Centre says it has seen activity against Canadian organisations from servers running ARTEX for several months, without attributing it to a specific actor. In its 21 November update it estimates that about 46% of the AI-enabled offensive tool infrastructure it sees globally runs ARTEX, 28% CyberStrikeAI and 14% PentAGI. Our explainer on [why the ARTEX framework is so popular](/experimental/artex-framework-why-so-popular/) covers that tool in detail.
+
+<figure>
+  <img src="/assets/images/experimental/bell-canada-breach-agentic-hacker-maximo-ai-tool-share.svg" alt="Bar chart of ARTEX, CyberStrikeAI and PentAGI shares of AI-enabled offensive infrastructure the Cyber Centre sees." width="1200" height="675" loading="lazy">
+  <figcaption>ARTEX runs nearly half of the AI-enabled offensive infrastructure the Cyber Centre sees globally (Canadian Centre for Cyber Security, 21 November 2026).</figcaption>
+</figure>
 
 The Cyber Centre says reconnaissance and exploitation that once took days or weeks can now take minutes. The Cyber Centre's October bulletin says some Storm-0940 activity using ARTEX went from target selection to privileged cloud access in under three hours. Test and staging systems are often the doors left open, because they hold copies of production data with weaker controls. The [WorkOS breach](/experimental/workos-breach-artex-ai-agent-escaped-sandbox/) showed the same weak point from a different direction.
 

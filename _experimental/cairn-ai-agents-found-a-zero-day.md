@@ -46,6 +46,11 @@ Amazon Threat Intelligence found a publicly hosted Cairn instance running with n
 
 The campaign began on 8 September 2026 against universities in East Asia. The operator's input was a list of IP addresses and one goal: obtain shell access.
 
+<figure>
+  <img src="/assets/images/experimental/cairn-ai-agents-found-a-zero-day-time-spent.svg" alt="Bar chart comparing 16 hours on Redis, 6 on credentials and 11 minutes finding the zero-day." width="1200" height="675" loading="lazy">
+  <figcaption>Hours of failed attempts came first; the zero-day then took about 11 minutes (Amazon Threat Intelligence).</figcaption>
+</figure>
+
 ### Phase 1: sixteen hours against Redis
 
 The agents spent about 16 hours on a single Redis server that allowed unauthenticated access. They tried replication abuse to load code, a scripting sandbox escape, writing configuration files, memory corruption, and a Log4Shell injection against another service on the same machine.
@@ -71,6 +76,11 @@ The vulnerability was previously unknown. The advisory linked in coverage, [GHSA
 ### Phase 5: from file write to root
 
 A file write is not a shell. The agents closed the gap with a neat trick. In a later session they wrote a Python reverse shell into `sitecustomize.py`, a file Python imports automatically at interpreter start-up. Then they called the application's training API, which spawned a fresh Python process. That process imported the payload and connected back, running as root.
+
+<figure>
+  <img src="/assets/images/experimental/cairn-ai-agents-found-a-zero-day-file-write-to-root.svg" alt="Four-stage chain from path traversal in an imaging app to a root reverse shell." width="1200" height="675" loading="lazy">
+  <figcaption>A file write became root because Python imports sitecustomize.py at start-up and the training API spawned a fresh process.</figcaption>
+</figure>
 
 | Stage | Time spent | Result |
 |:--|:--|:--|
@@ -98,6 +108,11 @@ Amazon is the fourth security company in about two months to report Cairn in rea
 | [NorForge](https://norforge.com/blog/inside_cairn) | More than 20 exposed Cairn panels across three clusters. The largest ran over 1,100 attack projects against US, Japanese and Australian targets |
 | Palo Alto Unit 42 | Suspected China-nexus actor CL-STA-1238 ran 25 operations against semiconductor, defence and civil society organisations and breached 10 |
 | Amazon Threat Intelligence | The university intrusion and zero-day described above |
+
+<figure>
+  <img src="/assets/images/experimental/cairn-ai-agents-found-a-zero-day-campaigns-by-the-numbers.svg" alt="Four figures from Gambit, NorForge and Unit 42 on Cairn campaigns beyond Amazon's case." width="1200" height="675" loading="lazy">
+  <figcaption>Three other security firms report large Cairn campaigns, from retailer theft to espionage operations.</figcaption>
+</figure>
 
 Two numbers from NorForge keep this in proportion: roughly **one task in ten reached its goal**, and the successful ones took **just under 23 hours** on average. Unit 42 adds that the breaches it saw relied mostly on weak credentials, authentication bypasses and old CVEs.
 

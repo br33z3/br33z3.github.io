@@ -29,6 +29,11 @@ Your GitHub history says you wrote it. Same author, same commit message, same da
 
 PolinRider is a supply chain campaign that poisons real developers' GitHub repositories by rewriting their existing commits to include a hidden loader controlled through the Ethereum blockchain. Apiiro, as reported by The Hacker News on 26 November 2026, counts at least 7,609 affected repositories across 2,330 accounts.
 
+<figure>
+  <img src="/assets/images/experimental/polinrider-github-repositories-poisoned-north-korea-by-the-numbers.svg" alt="Four headline figures for PolinRider, including 7,609 poisoned repositories across 2,330 GitHub accounts." width="1200" height="675" loading="lazy">
+  <figcaption>Apiiro counts at least 7,609 poisoned repositories, and 86% sit on established personal accounts (Apiiro, via The Hacker News).</figcaption>
+</figure>
+
 ## What is PolinRider?
 
 PolinRider is the name researchers use for a family of loaders, in Python, JavaScript and TypeScript, planted in public repositories to infect anyone who builds or tests them. The Hacker News reports it is assessed to be a sub-cluster operating in parallel with Contagious Interview, the long-running North Korea-linked campaign that lures developers with fake job interviews.
@@ -52,6 +57,11 @@ The counts come from different researchers measuring different things, so they s
 
 Apiiro's Shmulik Cohen told The Hacker News: "These are real developers, not throwaway accounts." Named victims include Neutralinojs, InstaWP Connect and fxhash.
 
+<figure>
+  <img src="/assets/images/experimental/polinrider-github-repositories-poisoned-north-korea-loader-variants.svg" alt="Bar chart of repositories found for the JavaScript, TypeScript and Python PolinRider loader variants." width="1200" height="675" loading="lazy">
+  <figcaption>Each loader variant has been counted by different researchers on different scopes, so these figures should not be added together.</figcaption>
+</figure>
+
 ## How does PolinRider infect repositories?
 
 Researchers describe several routes, all ending with malicious code in a trusted repository.
@@ -69,6 +79,11 @@ Researchers describe several routes, all ending with malicious code in a trusted
 The loaders do not hard-code their server. SafeDep found that the Python loader reads the newest transaction from a specific Ethereum wallet through public APIs, decodes JavaScript stored in that transaction and runs it with Node.js. Later stages read a server address from another wallet's transactions and download further code.
 
 This "dead drop" design (MITRE ATT&CK T1102.001, as SafeDep's earlier analysis maps it) means operators can switch servers by posting a new transaction, and takedowns of a single server do not stop the loader. SafeDep and StepSecurity both list five server addresses used by one wallet since 4 September 2026.
+
+<figure>
+  <img src="/assets/images/experimental/polinrider-github-repositories-poisoned-north-korea-attack-chain.svg" alt="Six-stage flow showing how PolinRider rewrites commits and fetches code through an Ethereum dead drop." width="1200" height="675" loading="lazy">
+  <figcaption>The chain runs from stolen GitHub access to Ethereum-delivered code, and cloning alone triggers nothing until a build, test or start.</figcaption>
+</figure>
 
 ## What does the PolinRider payload do?
 

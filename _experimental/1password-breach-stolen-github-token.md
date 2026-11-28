@@ -37,6 +37,11 @@ According to 1Password's own post, the attacker used that access to read source 
 
 That makes this an integrity incident as well as a data theft, a point the Cloud Security Alliance stresses in its research note. Someone outside the company changed what production code did.
 
+<figure>
+  <img src="/assets/images/experimental/1password-breach-stolen-github-token-attack-chain.svg" alt="Diagram of the attack path from a stolen GitHub token through CI/CD and backend code to customer account data." width="1200" height="675" loading="lazy">
+  <figcaption>One stolen developer token led to code in production that pulled customer data, as described by 1Password.</figcaption>
+</figure>
+
 ## Timeline
 
 | Date | Event |
@@ -46,6 +51,11 @@ That makes this an integrity incident as well as a data theft, a point the Cloud
 | 25 Nov 2026 | 1Password publishes its disclosure; BleepingComputer reports the same day. |
 | 26 Nov 2026 | Help Net Security and the Cloud Security Alliance publish analyses. |
 | "Coming weeks" | 1Password promises a root cause analysis. |
+
+<figure>
+  <img src="/assets/images/experimental/1password-breach-stolen-github-token-timeline.svg" alt="Timeline from the 19 November investigation start to the promised root cause analysis." width="1200" height="675" loading="lazy">
+  <figcaption>Six days passed between the start of the investigation and the public disclosure. Dates as reported by 1Password.</figcaption>
+</figure>
 
 ## What data was taken, and what was not?
 

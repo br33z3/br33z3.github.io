@@ -53,6 +53,11 @@ If ARTEX is new to you, start with our explainer on [why the ARTEX framework bec
 | Input tokens in one intrusion | About 1.4 billion | CrowdStrike |
 | Controllers | 1 | CrowdStrike |
 
+<figure>
+  <img src="/assets/images/experimental/vapor-panda-artex-ai-agents-200-organisations-by-the-numbers.svg" alt="VAPOR PANDA campaign headline figures: 200+ targets, 14+ countries, 9 confirmed intrusions, 11 days" width="1200" height="675" loading="lazy">
+  <figcaption>Over 200 organisations were targeted in 11 days, but only nine intrusions were confirmed (data: CrowdStrike).</figcaption>
+</figure>
+
 The targets were foreign ministries in Latin America, Europe, Asia and the Middle East, a Middle East interior ministry, a European presidency and prime minister's office, telecom providers in the US, Belgium and the Philippines, and US firms in pharma, semiconductors, defence, nuclear and finance.
 
 SafeBreach points out that pharma, semiconductors, nuclear and defence are new sectors for this group. The agents let it go wider than before.
@@ -66,6 +71,11 @@ None of the reported break-ins needed a zero-day. Every chain described by Crowd
 - **A Greek government entity:** a 2022 directory export held authentication keys that were likely never rotated. The agents forged an admin token, read mailboxes, pulled VPN configs from sent mail, and used a VPN client key from a May 2024 leak.
 
 CrowdStrike also says the operator told the agents to find hosts without its own Falcon sensor. Unmonitored servers were the preferred path.
+
+<figure>
+  <img src="/assets/images/experimental/vapor-panda-artex-ai-agents-200-organisations-pharma-chain.svg" alt="Four-step intrusion chain at a US pharma company from unsigned SAML to enterprise admin" width="1200" height="675" loading="lazy">
+  <figcaption>The pharma chain needed no zero-day, only an unsigned SAML assertion, an XXE flaw and an over-powerful cloud role (CrowdStrike).</figcaption>
+</figure>
 
 This pattern matches what we saw in [the Swiss AI agent attacks on critical infrastructure](/experimental/swiss-ai-agent-cyberattacks-critical-infrastructure/): the agents are fast and persistent, not clever.
 

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How the intrusions progressed after entry</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How the intrusions progressed after entry</text>
+<rect x="40" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Exploit servers</text>
+<text x="58" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Vulnerable Exchange</text>
+<text x="58" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">and web servers get</text>
+<text x="58" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">web shells;</text>
+<text x="58" y="382" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">phishing is a</text>
+<text x="58" y="407" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">second track</text>
+<path d="M299 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="347" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Spread</text>
+<text x="347" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Log-on scripts on a</text>
+<text x="347" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">compromised domain</text>
+<text x="347" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">controller download</text>
+<text x="347" y="382" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">KUKURAT</text>
+<path d="M588 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="636" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Steal</text>
+<text x="636" y="299" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">credentials</text>
+<text x="636" y="338" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">LSASS dumps via</text>
+<text x="636" y="364" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">rundll32 and</text>
+<text x="636" y="388" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">comsvcs.dll by</text>
+<text x="636" y="414" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">ordinal, plus</text>
+<text x="636" y="438" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">DCSync and Mimikatz</text>
+<path d="M877 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="925" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Take mailboxes</text>
+<text x="925" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Exchange</text>
+<text x="925" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">impersonation role</text>
+<text x="925" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">holders found,</text>
+<text x="925" y="382" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">FullAccess granted</text>
+<text x="925" y="407" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">on every mailbox</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Palo Alto Networks Unit 42</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>

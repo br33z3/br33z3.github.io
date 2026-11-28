@@ -29,6 +29,11 @@ Around 4,200 servers running AI attack frameworks were sitting on the open inter
 
 The short answer: most exposed AI attack framework servers run ARTEX, only a small fraction were seen attacking anything, and the ones that did attack went after old, well-known bugs. That makes this a visibility problem defenders can act on today.
 
+<figure>
+  <img src="/assets/images/experimental/exposed-ai-attack-framework-servers-shadowserver-by-the-numbers.svg" alt="Four headline figures from Shadowserver: 4,200 exposed servers, 500 more, 15 frameworks, 80 attacking IPs" width="1200" height="675" loading="lazy">
+  <figcaption>About 4,200 servers were exposed, but only the 80-plus honeypot IPs were seen attacking. Data: Shadowserver.</figcaption>
+</figure>
+
 ## What did Shadowserver find?
 
 Shadowserver found around 4,200 exposed instances on 23 November, up from just under 3,700 the day before. Earlier in the week the count had peaked at 3,850 on 17 November, dipped, then climbed again from the 21st.
@@ -47,6 +52,11 @@ ARTEX dominates. Shadowserver's figures are approximate and read from its dashbo
 | AntiFox | around 200 | ARTEX-based; grew from a handful |
 | PentAGI | below 200 | Fell from over 400 on 17 November |
 | All others combined | fewer than 100 | Includes Cairn, Strix, PentestGPT, Xalgorix |
+
+<figure>
+  <img src="/assets/images/experimental/exposed-ai-attack-framework-servers-shadowserver-frameworks.svg" alt="Bar chart of approximate exposed instances for PentestCode, CyberStrikeAI, AntiFox, PentAGI and others" width="1200" height="675" loading="lazy">
+  <figcaption>After ARTEX, PentestCode and CyberStrikeAI are the largest exposed groups. Approximate figures from Shadowserver.</figcaption>
+</figure>
 
 By 22 November, ARTEX and AntiFox together made up three-quarters of everything Shadowserver saw. If you have followed our coverage of [why ARTEX became so popular](/experimental/artex-framework-why-so-popular/), that share will not surprise you.
 

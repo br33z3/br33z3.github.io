@@ -47,6 +47,11 @@ GreyNoise is clear on what it does not know. It writes that it does not attribut
 | Countries | 17, including the US, UK, Germany, France, India, Australia and China |
 | Sectors | Finance, energy, government, transport, mining, engineering, manufacturing |
 
+<figure>
+  <img src="/assets/images/experimental/gt13-check-point-management-servers-campaign-by-the-numbers.svg" alt="Four headline figures: at least 22 organisations, 24 management servers, 99 attacker IPs, 17 countries" width="1200" height="675" loading="lazy">
+  <figcaption>GT13 reached at least 22 organisations in 17 countries through 24 management servers. Data: GreyNoise.</figcaption>
+</figure>
+
 GreyNoise says the campaign does not appear focused on any one region or industry. The 22 versus 24 gap is not explained in the post, and the published IP table is shorter than the 99 in the summary, so treat the counts as approximate.
 
 ## How did the attack unfold?
@@ -59,6 +64,11 @@ GreyNoise watched the actor through a relay box the actor itself controlled, whi
 - **20 to 26 October:** a victim machine connected back as a Chisel client. Through the tunnel, a CVE-2026-16232 script ran more than 100 management tasks on several Check Point servers.
 - **26 October:** a bulk certificate task hit 24 compromised management servers, with output saved to the hop. One error message showed a `/usr/lib/.libproc.so` entry in `/etc/ld.so.preload`, which GreyNoise says may indicate an implant.
 - **2 November:** GreyNoise's visibility ended.
+
+<figure>
+  <img src="/assets/images/experimental/gt13-check-point-management-servers-campaign-timeline.svg" alt="Timeline of GT13 activity from the 2 October file server takeover to 2 November" width="1200" height="675" loading="lazy">
+  <figcaption>GreyNoise followed the actor from a file server foothold to bulk tasks on 24 management servers. Data: GreyNoise.</figcaption>
+</figure>
 
 The management tasks are the alarming part. GreyNoise lists copying the firewall database and internal CA, minting a new certificate named pivot.p12, and unloading security policies, which it says would disable the firewall. With a firewall's CA and configuration, an attacker can map the whole network and potentially impersonate trusted components.
 

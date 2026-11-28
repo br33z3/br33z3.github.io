@@ -35,6 +35,11 @@ An attacker uploaded two wheel-only releases of `agent-framework`, a Python pack
 
 Neither release changed the framework's real code or added a dependency. The package kept working, which is exactly why automated update bots happily picked it up. JFrog says Renovate pull requests appeared within six minutes of 1.26.1 landing.
 
+<figure>
+  <img src="/assets/images/experimental/microsoft-agent-framework-pypi-attack-1-26-1-by-the-numbers.svg" alt="Three headline numbers: 190,000 monthly downloads, 33 minutes between releases and 3 real victims." width="1200" height="675" loading="lazy">
+  <figcaption>A package with about 190,000 monthly downloads was poisoned twice, yet Wiz counted only three real victims.</figcaption>
+</figure>
+
 When I checked on 28 November, PyPI listed 1.26.0 as the latest release and the `microsoft/agent-framework` GitHub repository returned a 404. SecurityWeek reported the repository was already unreachable on 18 November and says it is unclear whether that is linked to the attack.
 
 ## Timeline
@@ -64,6 +69,11 @@ According to the GitHub advisory, Wiz and JFrog, the payload:
 - compressed everything and sent one HTTPS POST to a webhook.site URL
 
 Version 1.26.2 changed tactics. It restored the original `__init__.py` byte for byte, moved the payload into new files named `af_runtime_diag.pth` and `af_runtime_diag.py`, and added GitHub Actions OIDC token theft for workflows with `id-token: write`. Orca reads the clean `__init__.py` as an attempt to beat diff-based review.
+
+<figure>
+  <img src="/assets/images/experimental/microsoft-agent-framework-pypi-attack-1-26-1-stealer-flow.svg" alt="Five-stage flow of the stealer from the .pth startup hook to a single HTTPS POST." width="1200" height="675" loading="lazy">
+  <figcaption>The payload ran before anyone imported the package, so every Python launch in the environment was a trigger.</figcaption>
+</figure>
 
 ## How did the attacker get publishing access?
 

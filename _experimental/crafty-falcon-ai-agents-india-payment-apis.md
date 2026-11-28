@@ -48,6 +48,11 @@ The reported target list is wide: non-banking financial companies (NBFCs), digit
 
 The 20 November advisory is reported only by Secure Blink, which notes that CERT-In has not tied it to CRAFTY FALCON by name. Treat that link as unconfirmed.
 
+<figure>
+  <img src="/assets/images/experimental/crafty-falcon-ai-agents-india-payment-apis-advisory-timeline.svg" alt="Timeline of four CERT-In advisories from 9 October to 20 November 2026." width="1200" height="675" loading="lazy">
+  <figcaption>Severity rose to critical on 4 November; the 20 November advisory is not tied to CRAFTY FALCON by name.</figcaption>
+</figure>
+
 ## Which AI tools does CRAFTY FALCON use?
 
 CERT-In reportedly named the ARTEX family, PentAGI, Cairn and CyberStrikeAI. Each was released as a security testing tool, and each can chain reconnaissance, exploitation and follow-up steps with little human input.
@@ -60,6 +65,11 @@ CERT-In reportedly named the ARTEX family, PentAGI, Cairn and CyberStrikeAI. Eac
 | CyberStrikeAI | Go-based platform wrapping 100+ tools | FortiGate mass exploitation, see [the CyberStrikeAI shutdown](/experimental/cyberstrikeai-shut-down-threatbook-forks/) |
 
 PentAGI is the notable addition. On 28 November 2026 its GitHub repository had 35,196 stars and 5,668 forks under the MIT licence. The Cloud Security Alliance found no public campaign attribution for it before this advisory. If you are comparing these tools for legitimate testing, our [Strix vs Shannon vs PentAGI comparison](/experimental/strix-vs-shannon-vs-pentagi-ai-pentest-agents/) covers how PentAGI works.
+
+<figure>
+  <img src="/assets/images/experimental/crafty-falcon-ai-agents-india-payment-apis-by-the-numbers.svg" alt="Three figures: four AI frameworks named, PentAGI star count and zero named victims." width="1200" height="675" loading="lazy">
+  <figcaption>The tooling is public and popular, while victims and losses remain undisclosed.</figcaption>
+</figure>
 
 ## How does CRAFTY FALCON steal money?
 
@@ -74,6 +84,11 @@ It goes after the payment plumbing, not the customers. According to the reportin
 - Merchant settlement API abuse and theft of crypto wallet keys.
 
 The AI fingerprint, per Ministry of Cyber Affairs' summary, is a large number of similar custom scripts refined quickly, which CERT-In called consistent with AI-assisted development. Attacks were reportedly timed for weekends and holidays.
+
+<figure>
+  <img src="/assets/images/experimental/crafty-falcon-ai-agents-india-payment-apis-payment-theft-chain.svg" alt="Four-stage flow from staging system entry to large transfers through the victim's own API." width="1200" height="675" loading="lazy">
+  <figcaption>The bank sees a trusted client, which is why verifying each transaction matters more than IP allow-lists.</figcaption>
+</figure>
 
 ## Why were remediated victims hit again?
 

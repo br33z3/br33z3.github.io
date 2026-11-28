@@ -52,6 +52,11 @@ PerfectPioneer is the earlier Go-based RAT, first seen in July 2025. Unit 42 ide
 | Transport | HTTP/3, falls back to HTTP/2 | HTTP/2 or HTTP/3 variant |
 | Notable extra | Built-in blocklist of destructive commands | Network, registry and file camouflage, watchdog |
 
+<figure>
+  <img src="/assets/images/experimental/kukurat-http3-rat-quic-c2-southeast-asia-by-the-numbers.svg" alt="Four headline numbers: six PerfectPioneer variants, 32 commands, 12 plus KUKURAT modules and 41 blocked keywords." width="1200" height="675" loading="lazy">
+  <figcaption>PerfectPioneer ships with fixed commands while KUKURAT grows through loadable modules, per Unit 42.</figcaption>
+</figure>
+
 One odd detail stands out. Later variants include a function Unit 42 calls isDangerousCommand, which blocks the operator from running 41 keywords and 16 patterns, such as format, shutdown and piped download-and-run commands, and from deleting 12 protected system paths. In plain terms, the authors built a safety switch to stop their own operators from breaking victim machines and drawing attention.
 
 ## Why HTTP/3 makes C2 harder to see
@@ -63,6 +68,11 @@ Many networks allow outbound UDP 443 because browsers use QUIC to reach large we
 ## Who is TGR-STA-0049?
 
 TGR-STA-0049 is Unit 42's name for the cluster behind both RATs. Unit 42 says the group has been active since at least March 2023 against government organisations in Southeast Asia, South America and Europe, and links it to the names REF7707, Earth Alux and Ink Dragon. It also ties the cluster to Squidoor, a backdoor also known as FINALDRAFT.
+
+<figure>
+  <img src="/assets/images/experimental/kukurat-http3-rat-quic-c2-southeast-asia-timeline.svg" alt="Timeline from the cluster's activity in March 2023 to Unit 42's November 2026 report." width="1200" height="675" loading="lazy">
+  <figcaption>The cluster has been active for years, and the HTTP/3 RATs only reached public reporting in November 2026.</figcaption>
+</figure>
 
 Unit 42's report does not name a country. Check Point, in a December 2025 report on Ink Dragon, calls it a Chinese threat actor and says several vendors assess the cluster as PRC-aligned. Check Point also lists CL-STA-0049 among its aliases but does not say whether that matches Unit 42's TGR label.
 
@@ -80,6 +90,11 @@ After that, the playbook was standard but thorough:
 - **Execution:** DLL sideloading with XOR-encrypted shellcode, and a decoy installer wrapped around a GlobalProtect installer.
 
 SOC Prime's summary of the report, published on 19 November, frames the entry the same way, as web shell exploitation combined with phishing.
+
+<figure>
+  <img src="/assets/images/experimental/kukurat-http3-rat-quic-c2-southeast-asia-attack-chain.svg" alt="Four-stage attack chain from web shell exploitation to log-on script spread, credential theft and mailbox access." width="1200" height="675" loading="lazy">
+  <figcaption>The intrusions started with unpatched Exchange and web servers, not with anything unique to HTTP/3, per Unit 42.</figcaption>
+</figure>
 
 ## How to detect KUKURAT and PerfectPioneer
 

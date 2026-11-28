@@ -49,6 +49,11 @@ Buyers bring their own SMTP servers, proxies and target lists. The seller runs a
 
 Inbox Loop treats spam placement as feedback. The kit sends a test message, reads the test mailbox over IMAP, and if the message landed in spam, the AI rewrites it and the cycle starts again.
 
+<figure>
+  <img src="/assets/images/experimental/themailer-ai-phishing-kit-inbox-loop-inbox-loop.svg" alt="Five-step loop in which TheMailer tests a message, reads the mailbox and has AI rewrite it." width="1200" height="675" loading="lazy">
+  <figcaption>Inbox Loop treats spam placement as feedback and repeats until a test copy reaches the inbox (Varonis).</figcaption>
+</figure>
+
 Operators can steer each rewrite with an "AI focus" field. The Varonis sample asks for a professional banking tone. A related tool, Inbox Finder, tries combinations of SMTP accounts, headers, encoding and DKIM settings against a seed mailbox until one combination reaches the inbox.
 
 This is the part that matters. Older kits shipped one template and hoped. TheMailer runs the same trial and error a human spammer would, but without the human.
@@ -76,6 +81,11 @@ The 145,133-entry target list in one screenshot is mostly Japanese business and 
 ## What the numbers do not show
 
 Most of the striking figures come from the seller, not from victims. That matters for anyone quoting them.
+
+<figure>
+  <img src="/assets/images/experimental/themailer-ai-phishing-kit-inbox-loop-seller-figures.svg" alt="Two seller-supplied TheMailer figures: a 24,829-email campaign and a 145,133-entry target list." width="1200" height="675" loading="lazy">
+  <figcaption>Both figures come from seller screenshots and do not show how many emails were delivered or how many victims were hit.</figcaption>
+</figure>
 
 - More than 24,000 views on a sales thread measure curiosity, not purchases. Varonis does not give a buyer count.
 - The 24,829-email campaign is a seller screenshot. It does not show how many emails reached inboxes, were opened or led to stolen credentials.

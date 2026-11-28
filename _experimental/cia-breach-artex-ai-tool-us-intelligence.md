@@ -55,6 +55,11 @@ ARTEX is an open-source multi-agent AI penetration testing framework. Its AI age
 
 It did not stay defensive. IDM reports that the developer removed the original repository after abuse, but that forks, archived copies and a commercial version persist, according to the FBI. Techzine, citing TechCrunch, says researchers found hundreds of publicly reachable ARTEX installations in early November.
 
+<figure>
+  <img src="/assets/images/experimental/cia-breach-artex-ai-tool-us-intelligence-timeline.svg" alt="Timeline from ARTEX publication in July 2026 to the New York Times report on 24 November." width="1200" height="675" loading="lazy">
+  <figcaption>The FBI warned eleven days before the Times story, and the ARTEX link remains unconfirmed.</figcaption>
+</figure>
+
 For the full background, see our explainer on [why the ARTEX framework became so popular with attackers](/experimental/artex-framework-why-so-popular/).
 
 ## Did China use ARTEX to hack the CIA?
@@ -68,6 +73,11 @@ The China link is plausible but thin. ARTEX was written by a Chinese developer, 
 The FBI issued a flash alert on 13 November 2026, eleven days before the Times story. As reported by Defence24, SOFX and IDM, it said malicious actors had used ARTEX since at least August 2026 against government agencies, defence contractors and financial institutions. IDM reports the FBI found some intrusions went from first targeting to privileged access in under three hours.
 
 Defence24 notes the alert does not explain how the intelligence system was breached. Nothing published so far does.
+
+<figure>
+  <img src="/assets/images/experimental/cia-breach-artex-ai-tool-us-intelligence-by-the-numbers.svg" alt="Three figures: three agencies affected, 11 days between alert and story, and under three hours." width="1200" height="675" loading="lazy">
+  <figcaption>The FBI sub-three-hour finding is why defenders are told to shrink their triage window.</figcaption>
+</figure>
 
 ## A month of federal incidents
 

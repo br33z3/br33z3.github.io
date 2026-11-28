@@ -35,6 +35,11 @@ On 24 November 2026 Switzerland's National Cyber Security Centre (NCSC), which R
 
 The advisory describes the tools as agentic offensive frameworks. In the agency's words, they search for vulnerabilities on their own, pick attack tools, judge the results and plan the next step. When one method is blocked, they switch to another known one.
 
+<figure>
+  <img src="/assets/images/experimental/swiss-ai-agent-cyberattacks-critical-infrastructure-agent-loop.svg" alt="Four-step loop showing how agentic attack frameworks find flaws, pick tools, judge results and plan." width="1200" height="675" loading="lazy">
+  <figcaption>The agency says these frameworks loop on their own and switch to another known method when one is blocked.</figcaption>
+</figure>
+
 Two days later, Reuters added the numbers the advisory leaves out.
 
 | Detail | Official advisory (24 Nov) | Reuters, citing BACS (26 Nov) |
@@ -45,6 +50,11 @@ Two days later, Reuters added the numbers the advisory leaves out.
 | Sectors | Not named | Electricity, water, telecoms (via SRF) |
 | Attribution | None | None given |
 | Tools named | ARTEX, CyberStrikeAI as examples | Not linked to specific attacks |
+
+<figure>
+  <img src="/assets/images/experimental/swiss-ai-agent-cyberattacks-critical-infrastructure-by-the-numbers.svg" alt="Three headline figures: five attacks, four successful, and three critical infrastructure operators targeted." width="1200" height="675" loading="lazy">
+  <figcaption>Reuters, citing BACS, reports four of five attacks succeeded, with three critical infrastructure operators among the targets.</figcaption>
+</figure>
 
 ## Do the sources agree?
 
@@ -67,6 +77,11 @@ ARTEX is a multi-agent penetration testing tool that, as the UK NCSC puts it, wa
 CyberStrikeAI is less covered in English. GitHub shows several Apache-2.0 forks of a project credited to the account Ed1s0nZ, with descriptions in Chinese calling it an AI-assisted platform for authorised penetration testing. When we queried the GitHub API on 28 November 2026, that original repository returned "not found", while forks remained online. We could not confirm why it is gone.
 
 The Swiss agency's most striking claim is about supply: it says the number of such AI agents available on the internet has almost doubled since October 2026.
+
+<figure>
+  <img src="/assets/images/experimental/swiss-ai-agent-cyberattacks-critical-infrastructure-timeline.svg" alt="Four-point timeline of the rise in agentic attacks from September to the 26 November Reuters report." width="1200" height="675" loading="lazy">
+  <figcaption>The UK and Swiss agencies both describe a sharp rise in agentic attacks over recent months (UK NCSC, Swiss NCSC, Reuters).</figcaption>
+</figure>
 
 ## The catch: this is not AI magic
 

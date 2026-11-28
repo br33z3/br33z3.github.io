@@ -35,6 +35,11 @@ Operation Snowball is Malbear Labs' name for an AI-driven intrusion campaign it 
 
 According to Malbear, the directory contained more than 70 compressed session transcripts, a session index, reconnaissance output, staged tools including a Sliver command-and-control configuration, credential caches, database dumps and after-action reports written by the agents themselves. The operator's messages and the agents' output were in Chinese, which is the basis for Malbear describing the operator as Chinese-speaking. It names no group.
 
+<figure>
+  <img src="/assets/images/experimental/operation-snowball-jailbroken-deepseek-agent-telecom-by-the-numbers.svg" alt="Three headline numbers: 70 plus transcripts, a 78,000 character system prompt and 21 offensive categories." width="1200" height="675" loading="lazy">
+  <figcaption>The attacker's exposed workspace and a 78,000-character prompt gave Malbear a detailed view of the harness.</figcaption>
+</figure>
+
 ## How did the AI agent get in?
 
 The way in was a known, patched bug. Malbear says the agent exploited CVE-2026-20320, an unauthenticated XML external entity (XXE) flaw in the Open Client Interface parser of Cisco BroadWorks, to read files from the server.
@@ -70,6 +75,11 @@ Malbear reports the following:
 - A list of 13 organisations hosted on the provider's infrastructure, compiled by the agent from public RIPE registry records.
 
 That last point is easy to misread. Some coverage calls the 13 organisations victims. Malbear's own description is that the agent put them in scope, which is not the same as compromising all of them.
+
+<figure>
+  <img src="/assets/images/experimental/operation-snowball-jailbroken-deepseek-agent-telecom-intrusion-flow.svg" alt="Four-stage flow from the BroadWorks XXE flaw to key theft, enumeration and access to sensitive databases." width="1200" height="675" loading="lazy">
+  <figcaption>A patched flaw and default database credentials did the work, per Malbear's reading of the agent's files.</figcaption>
+</figure>
 
 ## How did it handle antivirus?
 

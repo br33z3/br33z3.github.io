@@ -35,6 +35,11 @@ Unit 42 tracked more than 10 campaigns between July and September 2026 in which 
 
 In every campaign the first foothold was a web shell deployed through a vulnerable web application. Unit 42 does not name the vulnerable software. After that, a human typically did some manual reconnaissance, then handed control to an agent.
 
+<figure>
+  <img src="/assets/images/experimental/detect-ai-agent-attacks-unit-42-ncsc-signals-attack-chain.svg" alt="Four-stage flow from web shell to manual recon to agent handoff to agent expansion" width="1200" height="675" loading="lazy">
+  <figcaption>Unit 42 saw the same pattern in every campaign: a web shell first, then a human, then an agent. Data: Unit 42.</figcaption>
+</figure>
+
 | Measurement (Unit 42) | Value |
 |---|---|
 | Campaigns tracked | More than 10, July to September 2026 |
@@ -46,6 +51,11 @@ In every campaign the first foothold was a web shell deployed through a vulnerab
 | Web shells pushed after finding an IIS server | More than 40 locations in 26 minutes |
 
 The timing figures come from a subset of the intrusions, not all of them. Treat 1.4 seconds as a median from Unit 42's data, not a universal threshold.
+
+<figure>
+  <img src="/assets/images/experimental/detect-ai-agent-attacks-unit-42-ncsc-signals-command-gap.svg" alt="Bar chart comparing the 23.9 second human command gap with the 1.4 second agent gap" width="1200" height="675" loading="lazy">
+  <figcaption>Once an agent took over, the median pause between commands fell from 23.9 to 1.4 seconds. Data: Unit 42.</figcaption>
+</figure>
 
 ## What did the agents actually do?
 
