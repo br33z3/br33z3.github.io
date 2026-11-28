@@ -10,6 +10,17 @@
   h2 { margin-top: 44px; }
   h3 { margin-top: 28px; }
   img { max-width: 100%; height: auto; border: 1px solid #2a2a2a; border-radius: 6px; }
+  #markdown-toc {
+    margin: 28px 0;
+    padding: 16px 20px 16px 36px;
+    background: #111;
+    border: 1px solid #2a2a2a;
+    border-radius: 6px;
+    font-size: 15px;
+    li { margin-bottom: 2px; }
+    ul { margin: 2px 0 2px 18px; }
+    a { text-decoration: none; }
+  }
   figure { margin: 32px 0; }
   figure img { display: block; width: 100%; }
   figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: #9a9a9a; }
