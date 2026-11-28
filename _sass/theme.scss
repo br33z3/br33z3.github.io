@@ -617,3 +617,19 @@ pre {
 ::-webkit-scrollbar-corner {
   background: transparent;
 }
+
+@media screen and (min-width: 961px) {
+  #content, #comments {
+    float: none;
+    width: auto;
+    max-width: none;
+    margin-left: 20%;
+    padding: 0 32px !important;
+  }
+
+  #main_content, #disqus_container {
+    float: none;
+    width: 100%;
+    max-width: 900px;
+  }
+}
