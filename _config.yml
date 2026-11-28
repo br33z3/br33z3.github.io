@@ -33,7 +33,8 @@ kramdown:
       disable : true
 exclude: [
    /*/*/_problems/*,
-   scripts
+   scripts,
+   README.md
 ]
 plugins:
    - jekyll-seo-tag
