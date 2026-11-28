@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Offensive AI News, Tools and GitHub Trends"
+description: "Field notes on offensive AI: autonomous pentest agents, AI-driven attacks seen in the wild, trending GitHub tools and what defenders should do about them."
+permalink: /experimental/
+image: /assets/images/experimental/offensive-ai.png
+---
+<div class="exp">
+  <h1>Offensive AI: news, tools and GitHub trends</h1>
+  <div class="exp-meta">
+    <span>Field notes by {{ site.author }}</span>
+    <span class="exp-views" data-views="experimental-index" data-hit hidden><i class="fa fa-eye" aria-hidden="true"></i> <span data-views-n>0</span> visitors</span>
+    <a href="{{ '/experimental/feed.xml' | relative_url }}"><i class="fa fa-rss" aria-hidden="true"></i> RSS</a>
+  </div>
+  <p>
+    AI agents moved from conference demos to real intrusions in 2026. This section tracks what actually matters for
+    penetration testers, red teamers and defenders: the frameworks attackers are running, the open-source agents worth
+    testing, and the research behind them. Every article links its primary sources.
+  </p>
+
+  <ul class="exp-cards">
+    {% assign docs = site.experimental | sort: "order" %}
+    {% for doc in docs %}
+    <li>
+      <h2><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a></h2>
+      <p>{{ doc.description }}</p>
+      <div class="exp-meta" style="margin:0">
+        <time datetime="{{ doc.date | date_to_xmlschema }}">{{ doc.date | date: "%-d %B %Y" }}</time>
+        <span class="exp-views" data-views="{{ doc.slug }}" hidden><i class="fa fa-eye" aria-hidden="true"></i> <span data-views-n>0</span> views</span>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Offensive AI: news, tools and GitHub trends",
+  "url": {{ '/experimental/' | absolute_url | jsonify }},
+  "author": { "@type": "Person", "name": {{ site.author | jsonify }}, "url": {{ '/' | absolute_url | jsonify }} },
+  "blogPost": [
+    {% for doc in docs %}
+    { "@type": "BlogPosting", "headline": {{ doc.title | jsonify }}, "url": {{ doc.url | absolute_url | jsonify }}, "datePublished": {{ doc.date | date_to_xmlschema | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>
+{% include view_counter.html %}

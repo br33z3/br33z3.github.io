@@ -1,0 +1,25 @@
+<script>
+  (function () {
+    var API = 'https://abacus.jasoncameron.dev/';
+    var NS = 'br33z3-github-io';
+    var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
+    var nodes = document.querySelectorAll('[data-views]');
+    Array.prototype.forEach.call(nodes, function (el) {
+      var key = el.getAttribute('data-views');
+      var mode = 'get';
+      if (el.hasAttribute('data-hit')) {
+        var seen = 'viewed:' + key;
+        try {
+          if (!sessionStorage.getItem(seen)) { mode = 'hit'; sessionStorage.setItem(seen, '1'); }
+        } catch (e) { mode = 'hit'; }
+      }
+      fetch(API + mode + '/' + NS + '/' + key)
+        .then(function (r) { return r.ok ? r.json() : { value: 0 }; })
+        .then(function (d) {
+          el.querySelector('[data-views-n]').textContent = fmt(d.value || 0);
+          el.hidden = false;
+        })
+        .catch(function () { });
+    });
+  })();
+</script>

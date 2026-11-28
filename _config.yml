@@ -1,6 +1,9 @@
 title: br33z3
 author: Berk Can Geyikci
 description: The Hacker Plus Theme
+url: https://br33z3.github.io
+lang: en-US
+future: true
 google_analytics:
 google_site_verification_content: 
 
@@ -37,6 +40,7 @@ plugins:
    - jemoji
    - jekyll-sitemap
    - jekyll-github-metadata
+   - jekyll-feed
 collections:
    pages:
       output: true
@@ -47,3 +51,18 @@ collections:
       output: true
    blog:
       output: true
+   experimental:
+      output: true
+      permalink: /experimental/:name/
+defaults:
+   - scope:
+        path: ""
+        type: experimental
+     values:
+        layout: experimental
+        seo:
+           type: BlogPosting
+feed:
+   collections:
+      experimental:
+         path: /experimental/feed.xml
