@@ -633,3 +633,16 @@ pre {
     max-width: 900px;
   }
 }
+
+@media screen and (max-width: 960px) {
+  #content, #comments {
+    margin-left: 0;
+  }
+
+  #main_content, #disqus_container {
+    float: none;
+    width: 92%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
