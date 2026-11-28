@@ -1,21 +1,21 @@
 ---
 layout: default
-title: "Offensive AI News, Tools and GitHub Trends"
-description: "Field notes on offensive AI: autonomous pentest agents, AI-driven attacks seen in the wild, trending GitHub tools and what defenders should do about them."
+title: "Offensive Security News: Attacks, Threat Intel and Tools"
+description: "Field notes on offensive security: real-world attacks, threat reports, exploited CVEs, red team tools and offensive AI, with what defenders should do next."
 permalink: /experimental/
-image: /assets/images/experimental/offensive-ai.png
+image: /assets/images/experimental/offensive-security.png
 ---
 <div class="exp">
-  <h1>Offensive AI: news, tools and GitHub trends</h1>
+  <h1>Offensive security: attacks, threat intel and tools</h1>
   <div class="exp-meta">
     <span>Field notes by {{ site.author }}</span>
     <span class="exp-views" data-views="experimental-index" data-hit hidden><i class="fa fa-eye" aria-hidden="true"></i> <span data-views-n>0</span> visitors</span>
     <a href="{{ '/experimental/feed.xml' | relative_url }}"><i class="fa fa-rss" aria-hidden="true"></i> RSS</a>
   </div>
   <p>
-    AI agents moved from conference demos to real intrusions in 2026. This section tracks what actually matters for
-    penetration testers, red teamers and defenders: the frameworks attackers are running, the open-source agents worth
-    testing, and the research behind them. Every article links its primary sources.
+    This section tracks what actually matters for penetration testers, red teamers and defenders: attacks seen in the
+    wild, new threat intelligence reports, actively exploited vulnerabilities, offensive tools worth testing and the
+    rise of offensive AI. Every article links its primary sources and ends with what defenders should do.
   </p>
 
   <ul class="exp-cards">
@@ -37,7 +37,7 @@ image: /assets/images/experimental/offensive-ai.png
 {
   "@context": "https://schema.org",
   "@type": "Blog",
-  "name": "Offensive AI: news, tools and GitHub trends",
+  "name": "Offensive security: attacks, threat intel and tools",
   "url": {{ '/experimental/' | absolute_url | jsonify }},
   "author": { "@type": "Person", "name": {{ site.author | jsonify }}, "url": {{ '/' | absolute_url | jsonify }} },
   "blogPost": [
