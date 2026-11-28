@@ -1,10 +1,11 @@
 ---
 layout: default
 title: "Berk Can Geyikci - Offensive Security Specialist"
+description: "Berk Can Geyikci (br33z3) - offensive security specialist. Penetration testing notes, a red team field manual, DEF CON 31 research and offensive AI analysis."
 ---
 # whoami - Berk Can Geyikci
 <head><meta name="google-site-verification" content="niviqyVs9FcPS97Y43BZWJGIXOWLRKfnGFa_U6klJSA" /></head>
-<img align="right" style="margin:20px" width="550px" height="400px" src="/assets/images/pp.jpg" alt="Berk Can Geyikci speaking at DEF CON 31 Recon Village">
+<img align="right" style="margin:20px" width="550px" height="400px" src="/assets/images/pp.jpg" alt="Berk Can Geyikci">
 <p>
 4+ year experienced offensive cyber security specialist. At his first job, worked 2 years on Barikat Cyber Security Turkey as consultant. In this time period, involved with 100 different on-field or remote security projects to the both multinational and domestic companies belong to various industries. After that, Berk worked in Turkey's biggest ISP company called Turk Telecom A.S.  
 </p>
