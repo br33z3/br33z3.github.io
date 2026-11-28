@@ -1,5 +1,6 @@
 ---
 layout: default
+permalink: /
 title: "Berk Can Geyikci - Offensive Security Specialist"
 description: "Berk Can Geyikci (br33z3) - offensive security specialist. Penetration testing notes, a red team field manual, DEF CON 31 research and offensive AI analysis."
 ---
