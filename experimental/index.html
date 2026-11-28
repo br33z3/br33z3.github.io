@@ -19,7 +19,7 @@ image: /assets/images/experimental/offensive-ai.png
   </p>
 
   <ul class="exp-cards">
-    {% assign docs = site.experimental | sort: "order" %}
+    {% assign docs = site.experimental | sort: "order" | reverse %}
     {% for doc in docs %}
     <li>
       <h2><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a></h2>
