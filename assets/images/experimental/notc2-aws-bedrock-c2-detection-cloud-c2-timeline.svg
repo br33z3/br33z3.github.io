@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Cloud services as C2: recent cases</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Cloud services as C2: recent cases</text>
+<line x1="300" y1="130" x2="300" y2="551" stroke="#3a3a3a" stroke-width="3"/>
+<text x="272" y="152" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Jul 2025</text>
+<circle cx="300" cy="144" r="9" fill="#b5e853"/>
+<text x="336" y="152" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Unit 42 documents HazyBeacon Lambda relay</text>
+<text x="272" y="270" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">May 2026</text>
+<circle cx="300" cy="262" r="9" fill="#b5e853"/>
+<text x="336" y="270" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Sysdig finds NATS C2 hunting AI keys</text>
+<text x="272" y="387" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Jun 2026</text>
+<circle cx="300" cy="379" r="9" fill="#b5e853"/>
+<text x="336" y="387" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Qualys details HazyBeacon defences</text>
+<text x="272" y="504" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Nov 2026</text>
+<circle cx="300" cy="496" r="9" fill="#b5e853"/>
+<text x="336" y="504" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Varonis publishes NotC2 proof of concept</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Unit 42, Sysdig, Qualys, Varonis</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
