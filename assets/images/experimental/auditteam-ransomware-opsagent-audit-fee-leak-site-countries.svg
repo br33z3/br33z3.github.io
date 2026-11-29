@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>AuditTeam leak-site claims by country</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">AuditTeam leak-site claims by country</text>
+<text x="40" y="167" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Russia</text>
+<rect x="390" y="136" width="560" height="46" rx="4" fill="#b5e853"/>
+<text x="964" y="167" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">19</text>
+<text x="40" y="235" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Italy</text>
+<rect x="390" y="204" width="265" height="46" rx="4" fill="#5f7a2c"/>
+<text x="669" y="235" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">9</text>
+<text x="40" y="303" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">South Korea</text>
+<rect x="390" y="272" width="147" height="46" rx="4" fill="#5f7a2c"/>
+<text x="551" y="303" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">5</text>
+<text x="40" y="370" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">United Kingdom</text>
+<rect x="390" y="340" width="118" height="46" rx="4" fill="#5f7a2c"/>
+<text x="522" y="370" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">4</text>
+<text x="40" y="438" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Hong Kong</text>
+<rect x="390" y="407" width="59" height="46" rx="4" fill="#5f7a2c"/>
+<text x="463" y="438" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">2</text>
+<text x="40" y="506" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Philippines</text>
+<rect x="390" y="475" width="59" height="46" rx="4" fill="#5f7a2c"/>
+<text x="463" y="506" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">2</text>
+<text x="40" y="574" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">China</text>
+<rect x="390" y="543" width="59" height="46" rx="4" fill="#5f7a2c"/>
+<text x="463" y="574" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">2</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: ransomware.live, 29 Nov 2026 (group claims)</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
