@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>n0n victim counts by tracker and date</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">n0n victim counts by tracker and date</text>
+<text x="40" y="180" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">SOCRadar 15 Oct</text>
+<rect x="390" y="150" width="130" height="46" rx="4" fill="#b5e853"/>
+<text x="534" y="180" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">93</text>
+<text x="40" y="276" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Cyberint 19 Oct</text>
+<rect x="390" y="244" width="168" height="46" rx="4" fill="#5f7a2c"/>
+<text x="572" y="276" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">120</text>
+<text x="40" y="370" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Check Point early Nov</text>
+<rect x="390" y="340" width="238" height="46" rx="4" fill="#5f7a2c"/>
+<text x="642" y="370" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">170+</text>
+<text x="40" y="466" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">SecurityWeek 20 Nov</text>
+<rect x="390" y="434" width="280" height="46" rx="4" fill="#5f7a2c"/>
+<text x="684" y="466" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">~200</text>
+<text x="40" y="560" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Ransomnews 20 Nov</text>
+<rect x="390" y="530" width="560" height="46" rx="4" fill="#5f7a2c"/>
+<text x="964" y="560" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">~400</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Counts as reported by each source; not independently verified</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
