@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>GhostFrame in the TAG-218 intrusion chain</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">GhostFrame in the TAG-218 intrusion chain</text>
+<rect x="40" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Edge VPN access</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">SonicWall, Palo</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Alto, Fortinet</text>
+<text x="58" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">targeted</text>
+<path d="M299 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="347" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Root on ESXi</text>
+<text x="347" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">GhostFrame has no</text>
+<text x="347" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">exploit of its own</text>
+<path d="M588 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="636" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Implant dropped</text>
+<text x="636" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">vmhostd-core copied</text>
+<text x="636" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">to /opt</text>
+<path d="M877 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="925" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Controls</text>
+<text x="925" y="229" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">disabled</text>
+<text x="925" y="268" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Firewall and</text>
+<text x="925" y="294" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">execInstalledOnly</text>
+<text x="925" y="318" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">off every 5s</text>
+<rect x="40" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Six-port C2</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">First TCP link</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">wins, others closed</text>
+<path d="M299 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="347" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">VM takeover</text>
+<text x="347" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Power, snapshots,</text>
+<text x="347" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">VNC, SOCKS5 pivot</text>
+<path d="M588 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">07</text>
+<text x="636" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Credential</text>
+<text x="636" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">theft</text>
+<text x="636" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">VMkatz reads VM</text>
+<text x="636" y="548" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">memory and disks</text>
+<path d="M877 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">08</text>
+<text x="925" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Settra leak</text>
+<text x="925" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">site</text>
+<text x="925" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Four targets later</text>
+<text x="925" y="548" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">listed</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Recorded Future Insikt Group, Unit 42, Huntress</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
