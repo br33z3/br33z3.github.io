@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Cloud One: from launch to breach</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Cloud One: from launch to breach</text>
+<line x1="300" y1="130" x2="300" y2="563" stroke="#3a3a3a" stroke-width="3"/>
+<text x="272" y="152" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">2017</text>
+<circle cx="300" cy="144" r="9" fill="#b5e853"/>
+<text x="336" y="152" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Cloud One program starts</text>
+<text x="272" y="246" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">2025</text>
+<circle cx="300" cy="238" r="9" fill="#b5e853"/>
+<text x="336" y="246" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Leidos replaces SAIC as prime</text>
+<text x="272" y="340" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Mar 2026</text>
+<circle cx="300" cy="332" r="9" fill="#b5e853"/>
+<text x="336" y="340" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Leidos wins $454.9M award</text>
+<text x="272" y="434" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Oct-Nov 2026</text>
+<circle cx="300" cy="426" r="9" fill="#b5e853"/>
+<text x="336" y="434" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Intrusion found during upgrade</text>
+<text x="272" y="528" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">27 Nov 2026</text>
+<circle cx="300" cy="520" r="9" fill="#b5e853"/>
+<text x="336" y="528" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Reuters reports the breach</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Reuters, The Defense Post</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
