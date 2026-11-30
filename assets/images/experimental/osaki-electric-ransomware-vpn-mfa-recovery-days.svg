@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Days from encryption found to each restart step</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Days from encryption found to each restart step</text>
+<text x="40" y="212" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Production restarts</text>
+<rect x="390" y="181" width="280" height="46" rx="4" fill="#b5e853"/>
+<text x="684" y="212" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">10 days</text>
+<text x="40" y="371" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Existing orders ship</text>
+<rect x="390" y="340" width="392" height="46" rx="4" fill="#5f7a2c"/>
+<text x="796" y="371" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">14 days</text>
+<text x="40" y="529" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">New orders accepted</text>
+<rect x="390" y="498" width="560" height="46" rx="4" fill="#5f7a2c"/>
+<text x="964" y="529" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">20 days</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Osaki Electric third report (planned dates)</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
