@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Stolen value by blockchain (USD million)</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Stolen value by blockchain (USD million)</text>
+<text x="40" y="173" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Ethereum</text>
+<rect x="390" y="142" width="560" height="46" rx="4" fill="#b5e853"/>
+<text x="964" y="173" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">$3,790M</text>
+<text x="40" y="252" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Bitcoin</text>
+<rect x="390" y="221" width="217" height="46" rx="4" fill="#5f7a2c"/>
+<text x="621" y="252" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">$1,470M</text>
+<text x="40" y="331" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Tron</text>
+<rect x="390" y="300" width="93" height="46" rx="4" fill="#5f7a2c"/>
+<text x="497" y="331" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">$628M</text>
+<text x="40" y="410" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">XRP Ledger</text>
+<rect x="390" y="379" width="44" height="46" rx="4" fill="#5f7a2c"/>
+<text x="448" y="410" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">$296M</text>
+<text x="40" y="489" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Solana</text>
+<rect x="390" y="458" width="14" height="46" rx="4" fill="#5f7a2c"/>
+<text x="418" y="489" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">$96M</text>
+<text x="40" y="568" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Five other chains</text>
+<rect x="390" y="537" width="11" height="46" rx="4" fill="#5f7a2c"/>
+<text x="415" y="568" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">$77M</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: TRM Labs, value at time of theft</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
