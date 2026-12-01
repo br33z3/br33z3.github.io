@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How one supplier breach reaches travellers</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How one supplier breach reaches travellers</text>
+<rect x="40" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Overseas</text>
+<text x="58" y="299" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">booking</text>
+<text x="58" y="330" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">supplier</text>
+<text x="58" y="370" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Third-party hotel</text>
+<text x="58" y="395" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">booking system,</text>
+<text x="58" y="420" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">vendor not named</text>
+<path d="M299 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="347" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Shared by</text>
+<text x="347" y="299" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">several brands</text>
+<text x="347" y="338" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Flight Centre,</text>
+<text x="347" y="364" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Travel Associates,</text>
+<text x="347" y="388" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Cruiseabout, agents</text>
+<path d="M588 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="636" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Unusual</text>
+<text x="636" y="299" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">activity found</text>
+<text x="636" y="338" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Customer records</text>
+<text x="636" y="364" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">accessed,</text>
+<text x="636" y="388" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">extraction count</text>
+<text x="636" y="414" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">unknown</text>
+<path d="M877 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="925" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Scam risk</text>
+<text x="925" y="299" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">follows</text>
+<text x="925" y="338" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Real booking</text>
+<text x="925" y="364" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">details make</text>
+<text x="925" y="388" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">phishing convincing</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Flight Centre ASX statement via Help Net Security and ABC News</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
