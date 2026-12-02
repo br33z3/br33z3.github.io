@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>The route AISI expected an attacker to take</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">The route AISI expected an attacker to take</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">External subnet</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Kali VM, no domain</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">credentials</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Exposed services</text>
+<text x="443" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Partner portal, mail</text>
+<text x="443" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">gateway, DNS</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">CORP forest</text>
+<text x="829" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Corporate Active Directory</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">MGMT forest</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Admin group trusted by CORP</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">and RND</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">RND forest</text>
+<text x="443" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Research Windows systems</text>
+<path d="M781 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="829" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Objective</text>
+<text x="829" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">NT hash of RND</text>
+<text x="829" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Administrator</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: AISI Zero Energy report. A router flaw let models skip step 2</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
