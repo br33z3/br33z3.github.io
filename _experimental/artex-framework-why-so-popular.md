@@ -1,8 +1,9 @@
 ---
-title: "ARTEX Framework: Why Is It So Popular With Hackers?"
+title: "What Is the ARTEX Framework? The AI Pentest Tool Explained"
 short_title: "ARTEX framework"
-description: "ARTEX is the open-source AI pentest framework that Google, Microsoft and Check Point now track in real attacks. How it works, why it spread, how to detect it."
+description: "ARTEX framework explained: the open-source AI pentest tool by Autumn-27, its forks (RuoJi6/ARTEX, Hinln/ARTEX), who uses it in attacks and how to detect it."
 date: 2026-11-28
+last_modified_at: 2026-12-02
 order: 1
 image: /assets/images/experimental/artex-framework.png
 image_alt: "ARTEX framework: an open-source AI agent framework for autonomous penetration testing"
@@ -24,6 +25,8 @@ faq:
   - q: "How do I detect ARTEX activity?"
     a: "Look for the behaviour, not the binary: bursts of tool execution a few seconds apart, wide credential validation across many cloud services from one identity, and exposed operator consoles. Public detection rule sets from Elastic and ThreatDefence cover ARTEX and similar frameworks."
 ---
+
+The ARTEX framework is an open-source AI penetration testing tool, first published on GitHub in July 2026 by a developer using the handle Autumn-27, in which LLM agents plan and run a full pentest with almost no human input. The original Autumn-27/ARTEX repository was taken down in October 2026, and the code now lives on in community forks such as RuoJi6/ARTEX and Hinln/ARTEX.
 
 Four months ago almost nobody had heard of ARTEX. Today it is named in threat reports from Google, Microsoft, Check Point and Arctic Wolf, and its forks collect tens of thousands of GitHub stars. This article explains what ARTEX is, why it spread faster than any offensive tool in recent memory, and what that means if you are the one defending.
 
