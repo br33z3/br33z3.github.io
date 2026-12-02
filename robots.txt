@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://br33z3.github.io/sitemap.xml
+Sitemap: https://br33z3.github.io/sitemap-articles.xml

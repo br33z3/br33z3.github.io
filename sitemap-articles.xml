@@ -1,0 +1,9 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ '/experimental/' | absolute_url }}</loc><lastmod>{{ site.time | date_to_xmlschema }}</lastmod></url>
+{% assign docs = site.experimental | sort: "order" | reverse %}{% for doc in docs %}<url><loc>{{ doc.url | absolute_url | xml_escape }}</loc><lastmod>{{ doc.last_modified_at | default: doc.date | date_to_xmlschema }}</lastmod></url>
+{% endfor %}</urlset>
