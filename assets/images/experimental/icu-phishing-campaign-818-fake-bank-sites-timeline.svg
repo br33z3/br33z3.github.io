@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>From stealer logs to an unmasked operator</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">From stealer logs to an unmasked operator</text>
+<line x1="300" y1="130" x2="300" y2="571" stroke="#3a3a3a" stroke-width="3"/>
+<text x="272" y="152" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">2020</text>
+<circle cx="300" cy="144" r="9" fill="#b5e853"/>
+<text x="336" y="152" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Operator active since at least</text>
+<text x="272" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">2021, 2023</text>
+<circle cx="300" cy="222" r="9" fill="#b5e853"/>
+<text x="336" y="230" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Infostealers hit his PCs</text>
+<text x="272" y="309" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Jan 2026</text>
+<circle cx="300" cy="301" r="9" fill="#b5e853"/>
+<text x="336" y="309" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Third infection logs the campaign</text>
+<text x="272" y="387" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Early Nov</text>
+<circle cx="300" cy="379" r="9" fill="#b5e853"/>
+<text x="336" y="387" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">KELA tracks about 640 domains</text>
+<text x="272" y="465" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">25 Nov</text>
+<circle cx="300" cy="457" r="9" fill="#b5e853"/>
+<text x="336" y="465" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">KELA publishes: 818 domains</text>
+<text x="272" y="544" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">1 Dec</text>
+<circle cx="300" cy="536" r="9" fill="#b5e853"/>
+<text x="336" y="544" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Help Net Security reports it</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: KELA, Help Net Security</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
