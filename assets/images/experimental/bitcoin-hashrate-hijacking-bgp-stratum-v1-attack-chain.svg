@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How the BGP hijack stole Stratum V1 hashrate</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How the BGP hijack stole Stratum V1 hashrate</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Forged /24 route</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">More specific than the</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">pool's /20, real owner kept</text>
+<text x="58" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">as origin</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Routers switch</text>
+<text x="443" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Traffic to the pool IP goes</text>
+<text x="443" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">to the attacker</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">TCP reset</text>
+<text x="829" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Miners drop and reconnect</text>
+<text x="829" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">to same host and IP</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Fake pool server</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Accepts any login, answers</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">in about 30 ms</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Real jobs relayed</text>
+<text x="443" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Work comes from another</text>
+<text x="443" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">large public pool</text>
+<path d="M781 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="829" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Shares credited</text>
+<text x="829" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Proof of work lands in the</text>
+<text x="829" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">attacker's account</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Braiins security alert</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>

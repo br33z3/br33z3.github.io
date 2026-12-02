@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Signals that a miner was talking to a fake pool</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Signals that a miner was talking to a fake pool</text>
+<rect x="40" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="166" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">16.8M</text>
+<text x="166" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Max share</text>
+<text x="166" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">difficulty</text>
+<text x="166" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Braiins Pool</text>
+<text x="166" y="480" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">ever sets</text>
+<rect x="329" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="456" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">2.1B</text>
+<text x="456" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Share</text>
+<text x="456" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">difficulty seen</text>
+<text x="456" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">from the fake</text>
+<text x="456" y="480" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">server</text>
+<rect x="618" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="744" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">30ms</text>
+<text x="744" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Fake server</text>
+<text x="744" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">handshake from</text>
+<text x="744" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Brazil</text>
+<rect x="907" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="1034" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">280ms</text>
+<text x="1034" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Real pool</text>
+<text x="1034" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">handshake from</text>
+<text x="1034" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Brazil</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Braiins security alert</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>

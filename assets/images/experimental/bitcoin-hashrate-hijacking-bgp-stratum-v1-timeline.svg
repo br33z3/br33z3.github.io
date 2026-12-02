@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Bitcoin hashrate hijacking, November 2026</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Bitcoin hashrate hijacking, November 2026</text>
+<line x1="300" y1="130" x2="300" y2="571" stroke="#3a3a3a" stroke-width="3"/>
+<text x="272" y="152" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Nov 7-12</text>
+<circle cx="300" cy="144" r="9" fill="#b5e853"/>
+<text x="336" y="152" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">19 episodes, mostly Brazil and Argentina</text>
+<text x="272" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Nov 16</text>
+<circle cx="300" cy="222" r="9" fill="#b5e853"/>
+<text x="336" y="230" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Brazil episode captured packet by packet</text>
+<text x="272" y="309" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Nov 20</text>
+<circle cx="300" cy="301" r="9" fill="#b5e853"/>
+<text x="336" y="309" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">4 waves, up to 1,600 sites, mostly Europe</text>
+<text x="272" y="387" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Nov 20 eve</text>
+<circle cx="300" cy="379" r="9" fill="#b5e853"/>
+<text x="336" y="387" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Provider blocks the propagating network</text>
+<text x="272" y="465" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Nov 22</text>
+<circle cx="300" cy="457" r="9" fill="#b5e853"/>
+<text x="336" y="465" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Forged routes still hit other blocks</text>
+<text x="272" y="544" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Nov 25</text>
+<circle cx="300" cy="536" r="9" fill="#b5e853"/>
+<text x="336" y="544" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Braiins alert and firmware 26.11</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Braiins security alert, 25 Nov 2026</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
