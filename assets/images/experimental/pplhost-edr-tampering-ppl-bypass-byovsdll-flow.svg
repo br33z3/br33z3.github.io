@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Technique 1: bring your own vulnerable service DLL</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Technique 1: bring your own vulnerable service DLL</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Admin foothold</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Attacker already holds</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">local admin</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Install old catalog</text>
+<text x="443" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Signed catalog makes an old</text>
+<text x="443" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">tapisrv.dll trusted</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Rewrite service config</text>
+<text x="829" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">ServiceDll, ObjectName,</text>
+<text x="829" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">privileges, LaunchProtected</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Restart as PPL</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Telephony svchost now runs</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">as SYSTEM and PPL</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Exploit old bug</text>
+<text x="443" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">CVE-2024-26230 gives code</text>
+<text x="443" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">execution inside PPL</text>
+<path d="M781 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="829" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Tamper</text>
+<text x="829" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Dump LSASS, suspend or kill</text>
+<text x="829" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">protected EDR</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Unit 42. Conceptual flow, admin rights required</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
