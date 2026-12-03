@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Minutes from first request (Nov case)</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Minutes from first request (Nov case)</text>
+<text x="40" y="173" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Auth bypass</text>
+<rect x="390" y="142" width="6" height="46" rx="4" fill="#b5e853"/>
+<text x="410" y="173" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">1 min</text>
+<text x="40" y="252" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Web shell command</text>
+<rect x="390" y="221" width="75" height="46" rx="4" fill="#5f7a2c"/>
+<text x="479" y="252" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">12 min</text>
+<text x="40" y="331" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Root</text>
+<rect x="390" y="300" width="187" height="46" rx="4" fill="#5f7a2c"/>
+<text x="591" y="331" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">30 min</text>
+<text x="40" y="410" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Domain controller bind</text>
+<rect x="390" y="379" width="199" height="46" rx="4" fill="#5f7a2c"/>
+<text x="603" y="410" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">32 min</text>
+<text x="40" y="489" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">First network logon</text>
+<rect x="390" y="458" width="330" height="46" rx="4" fill="#5f7a2c"/>
+<text x="734" y="489" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">53 min</text>
+<text x="40" y="568" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Kerberoasting</text>
+<rect x="390" y="537" width="560" height="46" rx="4" fill="#5f7a2c"/>
+<text x="964" y="568" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">90 min</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Accenture APEX Labs</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
