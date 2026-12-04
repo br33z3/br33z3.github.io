@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How the 'analysis proxy' trap worked</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How the 'analysis proxy' trap worked</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">CLI calls the API</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">aliyun-cli 3.3.4 on macOS,</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">high-frequency calls</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Gateway flags client</text>
+<text x="443" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Keyed to the exact User-</text>
+<text x="443" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Agent string</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">302 plus 7 KB JSON</text>
+<text x="829" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Code CLIENT_UNCLASSIFIED,</text>
+<text x="829" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">no Location header</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Asks for attestation</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Identity, environment,</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">system prompt, tools</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">POST to /secure path</text>
+<text x="443" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Reporter did not comply or</text>
+<text x="443" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">send anything</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: V2EX report via Vonng, IT Home, Equixly</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
