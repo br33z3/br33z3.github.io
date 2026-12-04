@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Woolworths data breach in numbers</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Woolworths data breach in numbers</text>
+<rect x="40" y="150" width="349" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="215" y="310" font-size="84" fill="#b5e853" font-weight="bold" text-anchor="middle">14M</text>
+<text x="215" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">records in the breached</text>
+<text x="215" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">database</text>
+<rect x="425" y="150" width="349" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="600" y="310" font-size="84" fill="#b5e853" font-weight="bold" text-anchor="middle">6</text>
+<text x="600" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">personal data fields</text>
+<text x="600" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">accessed</text>
+<rect x="811" y="150" width="349" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="985" y="310" font-size="84" fill="#b5e853" font-weight="bold" text-anchor="middle">0</text>
+<text x="985" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">ransom demands received</text>
+<text x="985" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">so far</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Woolworths via ABC, Reuters, Cyber Daily</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
