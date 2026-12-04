@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>AD RMS attack: from one key to another forest</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">AD RMS attack: from one key to another forest</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Find the cluster</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Any domain user can locate</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">AD RMS</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Join Service Group</text>
+<text x="443" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Membership reaches the</text>
+<text x="443" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">admin surface</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Export the SLC key</text>
+<text x="829" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Trusted publishing domain</text>
+<text x="829" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">export</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Forge a RAC</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Sign a fake identity</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">certificate</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Ask the partner forest</text>
+<text x="443" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Its trusted user domain</text>
+<text x="443" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">checks the signature</text>
+<path d="M781 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="829" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Get a use license</text>
+<text x="829" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Documents shared with the</text>
+<text x="829" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">victim open</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Huntress (Andrew Schwartz), Cyber Press</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
