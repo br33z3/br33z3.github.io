@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Rumoured N/3 attack: bits of security (unconfirmed)</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Rumoured N/3 attack: bits of security (unconfirmed)</text>
+<text x="40" y="192" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">256-bit ECC, assumed</text>
+<rect x="390" y="161" width="373" height="46" rx="4" fill="#b5e853"/>
+<text x="777" y="192" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">128 bits</text>
+<text x="40" y="311" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">256-bit ECC, rumoured</text>
+<rect x="390" y="280" width="248" height="46" rx="4" fill="#5f7a2c"/>
+<text x="652" y="311" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">85 bits</text>
+<text x="40" y="430" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">P-384, assumed</text>
+<rect x="390" y="399" width="560" height="46" rx="4" fill="#5f7a2c"/>
+<text x="964" y="430" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">192 bits</text>
+<text x="40" y="549" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">P-384, rumoured</text>
+<rect x="390" y="518" width="373" height="46" rx="4" fill="#5f7a2c"/>
+<text x="777" y="549" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">128 bits</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: John D. Cook; rumour only, no lab or agency has confirmed it</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
