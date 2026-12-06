@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Top speedups vs v8.0.0 (best case)</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Top speedups vs v8.0.0 (best case)</text>
+<text x="40" y="180" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">scrypt 8900</text>
+<rect x="390" y="150" width="560" height="46" rx="4" fill="#b5e853"/>
+<text x="964" y="180" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">3.2x</text>
+<text x="40" y="276" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Kerberos RC4 + rules</text>
+<rect x="390" y="244" width="560" height="46" rx="4" fill="#5f7a2c"/>
+<text x="964" y="276" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">3.2x</text>
+<text x="40" y="370" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">MD6 (256)</text>
+<rect x="390" y="340" width="455" height="46" rx="4" fill="#5f7a2c"/>
+<text x="859" y="370" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">2.6x</text>
+<text x="40" y="466" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Metal slow hashes</text>
+<rect x="390" y="434" width="282" height="46" rx="4" fill="#5f7a2c"/>
+<text x="686" y="466" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">1.61x</text>
+<text x="40" y="560" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Mode 2811 salts</text>
+<rect x="390" y="530" width="252" height="46" rx="4" fill="#5f7a2c"/>
+<text x="656" y="560" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">1.44x</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: hashcat v8.1.0 release notes</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
