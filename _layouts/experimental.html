@@ -53,9 +53,22 @@ layout: default
   <section>
     <h2 id="keep-reading">Keep reading</h2>
     <ul>
-      {% assign others = site.experimental | sort: "order" | reverse %}{% for doc in others limit: 6 %}{% if doc.url != page.url %}
+      {% assign others = site.experimental | sort: "order" | reverse %}
+      {% assign picked = "|" | append: page.url | append: "|" %}{% assign count = 0 %}
+      {% assign thresholds = "2,1,0" | split: "," %}
+      {% for th in thresholds %}{% assign min = th | plus: 0 %}
+        {% for doc in others %}{% if count >= 6 %}{% break %}{% endif %}
+          {% assign key = "|" | append: doc.url | append: "|" %}
+          {% unless picked contains key %}
+            {% assign shared = 0 %}
+            {% if min > 0 %}{% for tag in doc.tags %}{% if page.tags contains tag %}{% assign shared = shared | plus: 1 %}{% endif %}{% endfor %}{% endif %}
+            {% if shared >= min %}
       <li><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a></li>
-      {% endif %}{% endfor %}
+              {% assign picked = picked | append: doc.url | append: "|" %}{% assign count = count | plus: 1 %}
+            {% endif %}
+          {% endunless %}
+        {% endfor %}
+      {% endfor %}
     </ul>
   </section>
 

@@ -16,6 +16,14 @@ Currently, he is working in Rabobank.
 </p>
 <br /><br /><br /><br />
 
+## Latest offensive security articles
+{% assign latest = site.experimental | sort: "order" | reverse %}
+<ul>
+{% for doc in latest limit: 8 %}<li><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a> <small>({{ doc.date | date: "%-d %B %Y" }})</small></li>
+{% endfor %}</ul>
+<p><a href="{{ '/experimental/' | relative_url }}">All articles: attacks, threat intel and tools &rarr;</a></p>
+<br />
+
 
 ## Certifications
 *      &nbsp;<span style="color:#00FFFF; font-size: 20px">**OSWE** - Offensive Security Web Expert</span><br />
