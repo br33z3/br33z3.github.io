@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Which PGP keys point to which ShinyHunters persona</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Which PGP keys point to which ShinyHunters persona</text>
+<rect x="40" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">2020 keys 89B3,</text>
+<text x="58" y="299" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">CE51</text>
+<text x="58" y="338" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Revoked 17 March</text>
+<text x="58" y="364" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">2026, reused to</text>
+<text x="58" y="388" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">sign 23 Nov</text>
+<text x="58" y="414" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">messages</text>
+<path d="M299 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="347" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">978A, March</text>
+<text x="347" y="299" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">2026</text>
+<text x="347" y="338" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Earlier leak site</text>
+<text x="347" y="364" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">key, later</text>
+<text x="347" y="388" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">recirculated by</text>
+<text x="347" y="414" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">SHINYCORP 2</text>
+<path d="M588 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="636" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">23D5 and AA78</text>
+<text x="636" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Imposter keys</text>
+<text x="636" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">posted on Telegram</text>
+<text x="636" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">and a forum in</text>
+<text x="636" y="382" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">October</text>
+<path d="M877 355 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="190" width="253" height="330" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="230" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="925" y="268" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">822E, new key</text>
+<text x="925" y="307" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Signed the 23</text>
+<text x="925" y="332" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">November return</text>
+<text x="925" y="357" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">announcement</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Cyble CRIL, BleepingComputer</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
