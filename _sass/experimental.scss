@@ -92,3 +92,78 @@
 }
 
 .exp-share { margin-top: 40px; font-size: 15px; a { margin-right: 14px; } }
+
+.exp-stats {
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  background: #0c0c0c;
+  padding: 18px 20px 20px;
+  margin: 28px 0 36px;
+  h2, h3 { margin: 0; }
+  h3 { font-size: 15px !important; color: #b5e853; margin-bottom: 10px; letter-spacing: 0.02em; }
+}
+.exp-stats-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 14px;
+  h2 { font-size: 21px !important; }
+}
+.exp-stats-note { font-size: 12px; color: #777; }
+.exp-stats-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+  gap: 10px;
+  .tile {
+    border: 1px solid #222;
+    border-radius: 5px;
+    padding: 12px 14px;
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .n { font-size: 26px; font-weight: 700; color: #f0f0f0; font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .l { font-size: 12px; color: #999; text-transform: uppercase; letter-spacing: 0.05em; }
+}
+.exp-stats-chart {
+  display: flex;
+  align-items: stretch;
+  gap: 4px;
+  height: 120px;
+  margin: 20px 0 24px;
+  &:empty { display: none; }
+  .bar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    min-width: 0;
+  }
+  .v { font-size: 10px; color: #888; font-variant-numeric: tabular-nums; height: 14px; }
+  .b { width: 100%; max-width: 28px; background: #3d4f1c; border-radius: 3px 3px 0 0; }
+  .d { font-size: 10px; color: #666; margin-top: 4px; }
+  .bar.today .b { background: #b5e853; }
+  .bar.today .d { color: #b5e853; }
+}
+.exp-stats-tops {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px 28px;
+}
+.exp-top {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  li { display: flex; align-items: flex-start; gap: 10px; padding: 7px 0; border-bottom: 1px solid #1d1d1d; font-size: 14px; }
+  li.empty { color: #777; border: 0; }
+  .rank { width: 20px; flex: none; color: #b5e853; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .body { flex: 1; min-width: 0; }
+  .body a { display: block; line-height: 1.35; }
+  .meter { display: block; height: 3px; background: #1d1d1d; border-radius: 2px; margin-top: 5px; overflow: hidden; }
+  .meter span { display: block; height: 100%; background: #b5e853; }
+  .n { flex: none; color: #aaa; font-variant-numeric: tabular-nums; }
+}

@@ -18,6 +18,32 @@ image: /assets/images/experimental/offensive-security.png
     rise of offensive AI. Every article links its primary sources and ends with what defenders should do.
   </p>
 
+  <section id="exp-stats" class="exp-stats" aria-label="Reader statistics">
+    <div class="exp-stats-head">
+      <h2 id="readers">Readers</h2>
+      <span class="exp-stats-note">Page views, UTC &middot; <span data-updated></span></span>
+    </div>
+    <div class="exp-stats-tiles">
+      <div class="tile"><span class="n" data-k="hour">&hellip;</span><span class="l">This hour</span></div>
+      <div class="tile"><span class="n" data-k="day">&hellip;</span><span class="l">Today</span></div>
+      <div class="tile"><span class="n" data-k="week">&hellip;</span><span class="l">This week</span></div>
+      <div class="tile"><span class="n" data-k="month">&hellip;</span><span class="l">This month</span></div>
+      <div class="tile"><span class="n" data-k="total">&hellip;</span><span class="l">All-time article reads</span></div>
+    </div>
+    <div class="exp-stats-chart" aria-label="Page views over the last 14 days"></div>
+    <div class="exp-stats-tops">
+      <div>
+        <h3>Most read this week</h3>
+        <ol class="exp-top" data-top="week"><li class="empty">Loading&hellip;</li></ol>
+      </div>
+      <div>
+        <h3>Most read of all time</h3>
+        <ol class="exp-top" data-top="all"><li class="empty">Loading&hellip;</li></ol>
+      </div>
+    </div>
+  </section>
+
+  <h2 id="all-articles">All articles</h2>
   <ul class="exp-cards">
     {% assign docs = site.experimental | sort: "order" | reverse %}
     {% for doc in docs %}
@@ -26,7 +52,7 @@ image: /assets/images/experimental/offensive-security.png
       <p>{{ doc.description }}</p>
       <div class="exp-meta" style="margin:0">
         <time datetime="{{ doc.date | date_to_xmlschema }}">{{ doc.date | date: "%-d %B %Y" }}</time>
-        <span class="exp-views" data-views="{{ doc.slug }}" hidden><i class="fa fa-eye" aria-hidden="true"></i> <span data-views-n>0</span> views</span>
+        <span class="exp-views" data-stat="{{ doc.slug }}" hidden><i class="fa fa-eye" aria-hidden="true"></i> <span data-views-n>0</span> views</span>
       </div>
     </li>
     {% endfor %}
@@ -47,4 +73,4 @@ image: /assets/images/experimental/offensive-security.png
   ]
 }
 </script>
-{% include view_counter.html %}
+<script type="application/json" id="exp-posts">{ {% for doc in docs %}{{ doc.slug | jsonify }}: { "t": {{ doc.title | jsonify }}, "u": {{ doc.url | relative_url | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %} }</script>

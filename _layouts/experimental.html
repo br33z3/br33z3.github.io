@@ -18,7 +18,7 @@ layout: default
     <span>By <span itemprop="author">{{ site.author }}</span></span>
     <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%-d %B %Y" }}</time>
     <span>{{ minutes }} min read</span>
-    <span class="exp-views" data-views="{{ page.slug }}" data-hit hidden><i class="fa fa-eye" aria-hidden="true"></i> <span data-views-n>0</span> views</span>
+    <span class="exp-views" data-views="{{ page.slug }}" data-hit data-post hidden><i class="fa fa-eye" aria-hidden="true"></i> <span data-views-n>0</span> views</span>
   </div>
 
   {% if page.image %}
@@ -109,4 +109,3 @@ layout: default
 }
 </script>
 {% endif %}
-{% include view_counter.html %}

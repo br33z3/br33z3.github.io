@@ -2,24 +2,153 @@
   (function () {
     var API = 'https://abacus.jasoncameron.dev/';
     var NS = 'br33z3-github-io';
-    var fmt = function (n) { return Number(n).toLocaleString('en-US'); };
-    var nodes = document.querySelectorAll('[data-views]');
-    Array.prototype.forEach.call(nodes, function (el) {
+    var STATS = 'https://raw.githubusercontent.com/br33z3/br33z3.github.io/stats/stats.json';
+    var fmt = function (n) { return Number(n || 0).toLocaleString('en-US'); };
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+
+    var queue = [], active = 0, LIMIT = 4;
+    function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+    function fetchValue(mode, key, retries) {
+      return fetch(API + mode + '/' + NS + '/' + key)
+        .then(function (r) {
+          if (r.status === 429 && retries > 0) return wait(3500).then(function () { return fetchValue(mode, key, retries - 1); });
+          if (r.status === 404) return 0;
+          return r.ok ? r.json().then(function (d) { return d.value || 0; }) : null;
+        })
+        .catch(function () { return null; });
+    }
+    function pump() {
+      while (active < LIMIT && queue.length) {
+        var job = queue.shift();
+        active++;
+        fetchValue(job.mode, job.key, 2).then((function (j) {
+          return function (v) { active--; j.resolve(v); pump(); };
+        })(job));
+      }
+    }
+    function call(mode, key) {
+      return new Promise(function (resolve) { queue.push({ mode: mode, key: key, resolve: resolve }); pump(); });
+    }
+
+    function isoWeek(d) {
+      var t = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()));
+      var day = t.getUTCDay() || 7;
+      t.setUTCDate(t.getUTCDate() + 4 - day);
+      var y = t.getUTCFullYear();
+      return { y: y, w: Math.ceil(((t - Date.UTC(y, 0, 1)) / 864e5 + 1) / 7) };
+    }
+    function dayKey(d) { return 'site-d-' + d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate()); }
+    var now = new Date();
+    var wk = isoWeek(now);
+    var keys = {
+      hour: 'site-h-' + now.getUTCFullYear() + pad(now.getUTCMonth() + 1) + pad(now.getUTCDate()) + pad(now.getUTCHours()),
+      day: dayKey(now),
+      week: 'site-w-' + wk.y + 'w' + pad(wk.w),
+      month: 'site-m-' + now.getUTCFullYear() + pad(now.getUTCMonth() + 1)
+    };
+    function postWeekKey(slug) { return (String(wk.y).slice(2) + 'w' + pad(wk.w) + '-' + slug).slice(0, 64); }
+
+    function firstVisit(id) {
+      try {
+        if (sessionStorage.getItem(id)) return false;
+        sessionStorage.setItem(id, '1');
+      } catch (e) { }
+      return true;
+    }
+
+    var hits = [];
+    if (firstVisit('viewed:site:' + location.pathname)) {
+      ['hour', 'day', 'week', 'month'].forEach(function (k) { hits.push(call('hit', keys[k])); });
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-views]'), function (el) {
       var key = el.getAttribute('data-views');
       var mode = 'get';
-      if (el.hasAttribute('data-hit')) {
-        var seen = 'viewed:' + key;
-        try {
-          if (!sessionStorage.getItem(seen)) { mode = 'hit'; sessionStorage.setItem(seen, '1'); }
-        } catch (e) { mode = 'hit'; }
+      if (el.hasAttribute('data-hit') && firstVisit('viewed:' + key)) {
+        mode = 'hit';
+        if (el.hasAttribute('data-post')) hits.push(call('hit', postWeekKey(key)));
       }
-      fetch(API + mode + '/' + NS + '/' + key)
-        .then(function (r) { return r.ok ? r.json() : { value: 0 }; })
-        .then(function (d) {
-          el.querySelector('[data-views-n]').textContent = fmt(d.value || 0);
-          el.hidden = false;
-        })
-        .catch(function () { });
+      var p = call(mode, key).then(function (v) {
+        if (v === null) return;
+        el.querySelector('[data-views-n]').textContent = fmt(v);
+        el.hidden = false;
+      });
+      if (mode === 'hit') hits.push(p);
     });
+
+    var panel = document.getElementById('exp-stats');
+    var cards = document.querySelectorAll('[data-stat]');
+    if (!panel && !cards.length) return;
+
+    if (panel) {
+      Promise.all(hits).then(function () {
+        ['hour', 'day', 'week', 'month'].forEach(function (k) {
+          call('get', keys[k]).then(function (v) {
+            var el = panel.querySelector('[data-k="' + k + '"]');
+            if (el) el.textContent = v === null ? '–' : fmt(v);
+          });
+        });
+        var chart = panel.querySelector('.exp-stats-chart');
+        if (!chart) return;
+        var days = [];
+        for (var i = 13; i >= 0; i--) days.push(new Date(now.getTime() - i * 864e5));
+        Promise.all(days.map(function (d) { return call('get', dayKey(d)); })).then(function (vals) {
+          var max = Math.max.apply(null, vals.map(function (v) { return v || 0; })) || 1;
+          chart.innerHTML = days.map(function (d, i) {
+            var v = vals[i] || 0;
+            var label = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+            return '<div class="bar' + (i === days.length - 1 ? ' today' : '') + '" title="' + label + ': ' + fmt(v) + ' views">' +
+              '<span class="v">' + (v ? fmt(v) : '') + '</span>' +
+              '<span class="b" style="height:' + Math.max(2, Math.round(v / max * 100)) + '%"></span>' +
+              '<span class="d">' + d.getUTCDate() + '</span></div>';
+          }).join('');
+        });
+      });
+    }
+
+    var postsEl = document.getElementById('exp-posts');
+    var posts = postsEl ? JSON.parse(postsEl.textContent) : {};
+    fetch(STATS, { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (s) {
+        if (!s || !s.posts) return;
+        Array.prototype.forEach.call(cards, function (el) {
+          var row = s.posts[el.getAttribute('data-stat')];
+          if (!row || !row[0]) return;
+          el.querySelector('[data-views-n]').textContent = fmt(row[0]);
+          el.hidden = false;
+        });
+        if (!panel) return;
+        var slugs = Object.keys(s.posts).filter(function (k) { return posts[k]; });
+        var total = slugs.reduce(function (a, k) { return a + (s.posts[k][0] || 0); }, 0);
+        var tEl = panel.querySelector('[data-k="total"]');
+        if (tEl) tEl.textContent = fmt(total);
+        var curWeek = wk.y + '-W' + pad(wk.w);
+        var render = function (idx, sel) {
+          var box = panel.querySelector(sel);
+          if (!box) return;
+          if (idx === 1 && s.week !== curWeek) { box.innerHTML = '<li class="empty">No reads counted yet this week.</li>'; return; }
+          var top = slugs.filter(function (k) { return s.posts[k][idx] > 0; })
+            .sort(function (a, b) { return s.posts[b][idx] - s.posts[a][idx]; }).slice(0, 10);
+          if (!top.length) { box.innerHTML = '<li class="empty">No reads counted yet this week.</li>'; return; }
+          var max = s.posts[top[0]][idx];
+          box.innerHTML = top.map(function (k, i) {
+            var v = s.posts[k][idx];
+            var a = document.createElement('a');
+            a.href = posts[k].u; a.textContent = posts[k].t;
+            return '<li><span class="rank">' + (i + 1) + '</span><span class="body">' + a.outerHTML +
+              '<span class="meter"><span style="width:' + Math.round(v / max * 100) + '%"></span></span></span>' +
+              '<span class="n">' + fmt(v) + '</span></li>';
+          }).join('');
+        };
+        render(1, '[data-top="week"]');
+        render(0, '[data-top="all"]');
+        var upd = panel.querySelector('[data-updated]');
+        if (upd && s.updated) {
+          var mins = Math.max(0, Math.round((Date.now() - Date.parse(s.updated)) / 60000));
+          upd.textContent = 'Rankings updated ' + (mins < 60 ? mins + ' min' : Math.round(mins / 60) + ' h') + ' ago';
+        }
+      })
+      .catch(function () { });
   })();
 </script>
