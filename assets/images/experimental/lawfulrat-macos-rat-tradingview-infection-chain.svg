@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How LawfulRAT installs itself</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How LawfulRAT installs itself</text>
+<rect x="40" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Fake</text>
+<text x="58" y="229" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">TradingView DMG</text>
+<text x="58" y="268" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">SystemInstall.app,</text>
+<text x="58" y="294" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">ad-hoc signed</text>
+<path d="M299 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="347" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Gatekeeper</text>
+<text x="347" y="229" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">override</text>
+<text x="347" y="268" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Victim clicks Open</text>
+<text x="347" y="294" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Anyway</text>
+<path d="M588 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="636" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Copy to core</text>
+<text x="636" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Fake Apple update</text>
+<text x="636" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">folder</text>
+<path d="M877 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="925" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Three</text>
+<text x="925" y="229" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">persistence</text>
+<text x="925" y="260" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">paths</text>
+<text x="925" y="300" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">LaunchAgent,</text>
+<text x="925" y="325" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">.zshrc, Git hooks</text>
+<rect x="40" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Repair</text>
+<text x="58" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">LaunchAgent</text>
+<text x="58" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Recreates what is</text>
+<text x="58" y="548" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">missing</text>
+<path d="M299 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="347" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Relay over</text>
+<text x="347" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">WebSocket</text>
+<text x="347" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Cloudflare-fronted,</text>
+<text x="347" y="548" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">port 443</text>
+<path d="M588 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">07</text>
+<text x="636" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Inner mutual</text>
+<text x="636" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">TLS</text>
+<text x="636" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Private hub CA</text>
+<path d="M877 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">08</text>
+<text x="925" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Operator tasks</text>
+<text x="925" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">steal, keylog,</text>
+<text x="925" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">hidden display</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Jamf Threat Labs</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
