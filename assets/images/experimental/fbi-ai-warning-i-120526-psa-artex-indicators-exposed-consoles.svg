@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Exposed ARTEX consoles, 1 June to 24 November</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Exposed ARTEX consoles, 1 June to 24 November</text>
+<text x="40" y="212" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">All exposed consoles</text>
+<rect x="390" y="181" width="560" height="46" rx="4" fill="#b5e853"/>
+<text x="964" y="212" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">8,427</text>
+<text x="40" y="371" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">After repo removal</text>
+<rect x="390" y="340" width="505" height="46" rx="4" fill="#5f7a2c"/>
+<text x="909" y="371" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">7,596</text>
+<text x="40" y="529" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Before repo removal</text>
+<rect x="390" y="498" width="55" height="46" rx="4" fill="#5f7a2c"/>
+<text x="459" y="529" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">831</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: crawl figures reported by The Hacker News</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
