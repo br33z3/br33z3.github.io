@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>SystemKiller in numbers</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">SystemKiller in numbers</text>
+<rect x="40" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="166" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">1,210</text>
+<text x="166" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">hashed process</text>
+<text x="166" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">names in its</text>
+<text x="166" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">kill list</text>
+<rect x="329" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="456" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">138</text>
+<text x="456" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">names Symantec</text>
+<text x="456" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">resolved</text>
+<rect x="618" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="744" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">30+</text>
+<text x="744" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">security</text>
+<text x="744" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">vendors</text>
+<text x="744" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">identified</text>
+<rect x="907" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="1034" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">5 s</text>
+<text x="1034" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">default loop</text>
+<text x="1034" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">between kill</text>
+<text x="1034" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">sweeps</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Symantec Threat Hunter Team, 9 December 2026</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
