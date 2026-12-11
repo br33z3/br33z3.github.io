@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Three weeks of reported US defense and diplomatic breaches</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Three weeks of reported US defense and diplomatic breaches</text>
+<line x1="300" y1="130" x2="300" y2="551" stroke="#3a3a3a" stroke-width="3"/>
+<text x="272" y="152" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">Late Nov</text>
+<circle cx="300" cy="144" r="9" fill="#b5e853"/>
+<text x="336" y="152" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">SHIFTS payment tool breached</text>
+<text x="272" y="270" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">4 Dec</text>
+<circle cx="300" cy="262" r="9" fill="#b5e853"/>
+<text x="336" y="270" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">Pentagon dev work taken offline</text>
+<text x="272" y="387" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">7 Dec</text>
+<circle cx="300" cy="379" r="9" fill="#b5e853"/>
+<text x="336" y="387" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">NBC reports SHIFTS breach</text>
+<text x="272" y="504" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="end">10 Dec</text>
+<circle cx="300" cy="496" r="9" fill="#b5e853"/>
+<text x="336" y="504" font-size="25" fill="#f0f0f0" font-weight="normal" text-anchor="start">NBC: two CYBERCOM networks hit</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: NBC News, IBTimes, TNW</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
