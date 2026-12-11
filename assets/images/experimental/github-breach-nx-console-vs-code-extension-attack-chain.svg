@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How one extension reached GitHub's code</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How one extension reached GitHub's code</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">TanStack npm packages</text>
+<text x="58" y="229" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">poisoned</text>
+<text x="58" y="268" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">84 versions, 11 May</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Nx contributor</text>
+<text x="443" y="229" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">infected</text>
+<text x="443" y="268" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">pnpm install pulls stealer</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Nx Console 18.95.0</text>
+<text x="829" y="229" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">published</text>
+<text x="829" y="268" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">18 May, stolen publish</text>
+<text x="829" y="294" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">rights</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">GitHub laptop auto-</text>
+<text x="58" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">updates</text>
+<text x="58" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">CLI OAuth token stolen</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Bulk repo download</text>
+<text x="443" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">About 4,300 internal repos</text>
+<path d="M781 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="829" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Secrets pulled via</text>
+<text x="829" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Actions</text>
+<text x="829" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">11 repos, runs deleted</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Nx postmortem, GitHub</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
