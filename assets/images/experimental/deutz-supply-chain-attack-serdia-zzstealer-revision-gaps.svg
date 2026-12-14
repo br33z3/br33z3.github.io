@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Minutes between collector script versions</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Minutes between collector script versions</text>
+<text x="40" y="173" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">v8 to v9</text>
+<rect x="390" y="142" width="219" height="46" rx="4" fill="#b5e853"/>
+<text x="623" y="173" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">13m 20s</text>
+<text x="40" y="252" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">v9 to v10</text>
+<rect x="390" y="221" width="440" height="46" rx="4" fill="#5f7a2c"/>
+<text x="844" y="252" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">26m 44s</text>
+<text x="40" y="331" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">v10 to v11</text>
+<rect x="390" y="300" width="203" height="46" rx="4" fill="#5f7a2c"/>
+<text x="607" y="331" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">12m 15s</text>
+<text x="40" y="410" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">v11 to v12</text>
+<rect x="390" y="379" width="560" height="46" rx="4" fill="#5f7a2c"/>
+<text x="964" y="410" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">33m 58s</text>
+<text x="40" y="489" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">v12 to v13</text>
+<rect x="390" y="458" width="133" height="46" rx="4" fill="#5f7a2c"/>
+<text x="537" y="489" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">8m 06s</text>
+<text x="40" y="568" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">v13 to v14</text>
+<rect x="390" y="537" width="147" height="46" rx="4" fill="#5f7a2c"/>
+<text x="551" y="568" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">8m 54s</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Microsoft, first observed delivery times on 3 Dec 2026 (UTC)</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
