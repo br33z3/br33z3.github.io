@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Signatures needed to recover a key</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Signatures needed to recover a key</text>
+<text x="40" y="192" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Ledger Taproot est.</text>
+<rect x="390" y="161" width="15" height="46" rx="4" fill="#b5e853"/>
+<text x="419" y="192" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">about 55</text>
+<text x="40" y="311" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Minerva simulated</text>
+<rect x="390" y="280" width="133" height="46" rx="4" fill="#5f7a2c"/>
+<text x="537" y="311" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">500</text>
+<text x="40" y="430" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Minerva library data</text>
+<rect x="390" y="399" width="320" height="46" rx="4" fill="#5f7a2c"/>
+<text x="724" y="430" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">1,200</text>
+<text x="40" y="549" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="start">Minerva smart card</text>
+<rect x="390" y="518" width="560" height="46" rx="4" fill="#5f7a2c"/>
+<text x="964" y="549" font-size="24" fill="#f0f0f0" font-weight="bold" text-anchor="start">2,100</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Galaxy Research via Malwarebytes; Minerva paper. Different settings.</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
