@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>Telemancon by the numbers</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">Telemancon by the numbers</text>
+<rect x="40" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="166" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">215</text>
+<text x="166" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">Telegram</text>
+<text x="166" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">channel names</text>
+<text x="166" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">for 2025-2026</text>
+<rect x="329" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="456" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">1,769</text>
+<text x="456" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">of 1,770 signed</text>
+<text x="456" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">pages match one</text>
+<text x="456" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">key</text>
+<rect x="618" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="744" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">19</text>
+<text x="744" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">real C2</text>
+<text x="744" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">addresses since</text>
+<text x="744" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">2023</text>
+<rect x="907" y="150" width="253" height="400" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="1034" y="310" font-size="64" fill="#b5e853" font-weight="bold" text-anchor="middle">512</text>
+<text x="1034" y="390" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">bit RSA key</text>
+<text x="1034" y="420" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">signs every C2</text>
+<text x="1034" y="450" font-size="24" fill="#f0f0f0" font-weight="normal" text-anchor="middle">address</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Malspark, 14 December 2026</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
