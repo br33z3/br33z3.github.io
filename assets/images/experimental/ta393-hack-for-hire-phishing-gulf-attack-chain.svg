@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>How a TA393 phishing campaign unfolds</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">How a TA393 phishing campaign unfolds</text>
+<rect x="40" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Target research</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Profiles from a</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">commercial OSINT</text>
+<text x="58" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">service</text>
+<path d="M299 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="347" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Small talk</text>
+<text x="347" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Benign email, no</text>
+<text x="347" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">link, tracking</text>
+<text x="347" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">pixel</text>
+<path d="M588 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="636" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Target replies</text>
+<text x="636" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Trust built across</text>
+<text x="636" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">email, SMS,</text>
+<text x="636" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">WhatsApp</text>
+<path d="M877 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="907" y="120" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="925" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="925" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Phishing link</text>
+<text x="925" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Sent in the same</text>
+<text x="925" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">thread days later</text>
+<rect x="40" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Trusted</text>
+<text x="58" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">redirect</text>
+<text x="58" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Open redirect or</text>
+<text x="58" y="548" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">WeTransfer PDF</text>
+<path d="M299 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="329" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="347" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="347" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">EvilGinx page</text>
+<text x="347" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Geofenced, proxies</text>
+<text x="347" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Microsoft login and</text>
+<text x="347" y="542" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">MFA</text>
+<path d="M588 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="618" y="375" width="253" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="636" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">07</text>
+<text x="636" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Mailbox access</text>
+<text x="636" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Mail, contacts,</text>
+<text x="636" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">attachments, no</text>
+<text x="636" y="542" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">malware</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Proofpoint Threat Research, December 2026</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
