@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>RandApp on macOS: from invite to backdoor</title>
+<rect width="1200" height="675" fill="#0d0d0d"/>
+<rect width="14" height="675" fill="#b5e853"/>
+<text x="40" y="78" font-size="36" fill="#f0f0f0" font-weight="bold" text-anchor="start">RandApp on macOS: from invite to backdoor</text>
+<rect x="40" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">01</text>
+<text x="58" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Fake invite page</text>
+<text x="58" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Lookalike Atlantic Council</text>
+<text x="58" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">meeting or CBS News guest</text>
+<text x="58" y="287" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">form</text>
+<path d="M395 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">02</text>
+<text x="443" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">Fake Cloudflare check</text>
+<text x="443" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Visitor is told to paste a</text>
+<text x="443" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">command into Terminal</text>
+<path d="M781 232 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="120" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="160" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">03</text>
+<text x="829" y="198" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">curl fetches RandApp</text>
+<text x="829" y="237" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Saved as ~/app, made</text>
+<text x="829" y="262" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">executable, run</text>
+<rect x="40" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="58" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">04</text>
+<text x="58" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">DotNetAgent installed</text>
+<text x="58" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">NativeAOT .NET backdoor</text>
+<text x="58" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">copied to Application</text>
+<text x="58" y="542" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Support</text>
+<path d="M395 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="425" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="443" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">05</text>
+<text x="443" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">LaunchAgent</text>
+<text x="443" y="484" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">persistence</text>
+<text x="443" y="524" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Runs at login and every 300</text>
+<text x="443" y="548" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">seconds</text>
+<path d="M781 488 h20 m-9 -8 l9 8 l-9 8" fill="none" stroke="#b5e853" stroke-width="3"/>
+<rect x="811" y="375" width="349" height="225" rx="10" fill="#161616" stroke="#3a3a3a" stroke-width="2"/>
+<text x="829" y="415" font-size="24" fill="#b5e853" font-weight="bold" text-anchor="start">06</text>
+<text x="829" y="453" font-size="25" fill="#f0f0f0" font-weight="bold" text-anchor="start">C2 polling</text>
+<text x="829" y="492" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">HTTPS every 60 to 120 s:</text>
+<text x="829" y="517" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">shell, download, upload</text>
+<text x="40" y="648" font-size="20" fill="#969696" font-weight="normal" text-anchor="start">Data: Iru threat research, 17 Dec 2026</text>
+<text x="1160" y="648" font-size="22" fill="#b5e853" font-weight="bold" text-anchor="end" font-family="Consolas, monospace">./br33z3</text>
+</svg>
