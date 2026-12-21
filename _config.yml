@@ -63,7 +63,3 @@ defaults:
         layout: experimental
         seo:
            type: BlogPosting
-feed:
-   collections:
-      experimental:
-         path: /experimental/feed.xml
